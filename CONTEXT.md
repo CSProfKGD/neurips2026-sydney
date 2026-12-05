@@ -1,6 +1,6 @@
 # NeurIPS 2026 Sydney conference companion
 
-Last updated: December 3, 2026.
+Last updated: December 5, 2026 (Toronto; December 6 in Sydney).
 
 ## Purpose and attendee
 
@@ -102,7 +102,7 @@ As of December 3, 2026 (the user's Toronto date):
 - Branding is non-interactive. Clicking the logo must not navigate or change the day. The user requested replacement branding with a generated, professional, Apple-inspired logo reading exactly “CSProfKGD @ NeurIPS2026”. The user subsequently requested removal of the adjacent aperture/viewfinder symbol. The text-only transparent wordmark is integrated at public/brand/csprofkgd-neurips2026-text-only.png. The original asset is retained, and generation/edit notes are stored alongside both assets.
 - The user's target phone is an iPhone 18 Pro Max. The layout has mobile safe-area spacing, comfortable controls, a sticky mobile header, and horizontally scrollable day/topic/section navigation. The test library has no exact iPhone 18 descriptor; representative large-phone Safari viewports are used without claiming physical-device testing.
 - Validation: 17 domain/data tests and 28 browser tests pass across desktop, narrow mobile, and large-phone Safari portrait/landscape. A further 21 production-build checks pass under /neurips2026/, including logo loading, deep links, persistence, themes, and desktop/Safari portrait/landscape layouts. The strict TypeScript check and production build pass. The logo has been visually inspected in both themes and at a representative large-phone viewport.
-- The GitHub Actions Pages workflow is prepared. No Git remote, repository URL, or deployed Pages URL is configured. Nothing has been published.
+- Publication update (December 5, Toronto): the GitHub Actions Pages workflow is configured for CSProfKGD/neurips2026-sydney. Origin is https://github.com/CSProfKGD/neurips2026-sydney.git and the live site uses https://csprofkgd.github.io/neurips2026-sydney/ . Publication validation is recorded below.
 
 The independent webpage reviewer has inspected rendered desktop and representative 440 × 956 Safari layouts. It confirmed the symbol removal and judged the visual foundation strong and ready for user review. Its mobile density feedback led to a compact day heading and an expandable briefing, bringing recommendations earlier on screen. Remaining review suggestions are to group concurrent oral tracks into one clear choice, reduce repeated event summaries in Overview, and use more informative daily briefing headings. These are review findings, not final user approval or a fresh data audit.
 
@@ -128,7 +128,7 @@ The displayed data-check time is based on source retrieval; an offline reparse d
 
 ## Review and deployment
 
-The webpage is approved and available in the local preview. The development server is intentionally retained while review is pending. GitHub Pages publication still needs the intended remote and deployment configuration. Final webpage approval has been received; proceed with the teaser brief below.
+The webpage is approved and available in the local preview. The development server is intentionally retained while review is pending. GitHub Pages publication has now been configured at https://csprofkgd.github.io/neurips2026-sydney/ . Final webpage approval has been received; proceed with the teaser brief below.
 
 ## Active 30-second commercial — V12 final premium-edit round
 
@@ -161,3 +161,13 @@ The independent director approved the chapter structure and new product staging:
 Use the selected Surkin “Tiger Rhythm” recording from https://www.youtube.com/watch?v=3pPCPFJFC_s as a continuous native source 3.840–33.840 excerpt. No tempo change, source rearrangement or constructed ending; only level processing and a 100ms safety fade. The recording is not CC BY. Private review and public-distribution rights are distinct; public rights remain unverified. Credit belongs in the post, not picture. See `commercial30/MUSIC-LICENSE.md`.
 
 Servers remain dashboard5173 and static/video5180. The V12 video link was verified HTTP200 and shared immediately after final review: http://127.0.0.1:5180/commercial30/output/my-neurips-30-v12.mp4?review=v12-final-primary . Bundled Node is documented in `commercial30/README.md`; the signed-app Node cannot load native Rollup. NumPy/Pillow are in the Mosaic builder venv. All captures use isolated state. `capture-final-products.mjs` creates genuine source views and exact card metadata. `VERSION=v12 render-cuts.mjs` reproduces the states and holds; `encode.py v12 60 --master`, `verify.py v12`, `check-type.py v12`, `timeline.py v12` and `storyboard.py v12` validate/export the actual film. The source ZIP is refreshed with final reports by `package.py` and checked for the current studio, timeline, captures and review evidence. Resume the director for meaningful revisions; do not broaden testing after checks pass without a new concern.
+
+## GitHub Pages publication and bookmark verification
+
+The user authorized verification, pushing the app to GitHub, and public GitHub Pages hosting for phone use on the first Sydney conference day. Only the app, public conference data, tests, workflow and repository documentation are committed; commercial/teaser production media remain local and untracked. No app behavior changes were needed.
+
+Local verification passed 20 domain/source tests, validation of 6,530 Sydney records and 81 recommendations, strict TypeScript and the production build under /neurips2026-sydney/. An independent reviewer exercised isolated WebKit at 440×763 portrait and 838×390 landscape: search an uncurated paper, save, My Schedule, reload, open a new tab, remove, and reload again. Counts and storage updated correctly, and no horizontal overflow was observed. This represents mobile Safari behavior, not physical iPhone 18 testing. User browser choices were untouched.
+
+Origin is https://github.com/CSProfKGD/neurips2026-sydney.git . GitHub Pages uses the Actions workflow with the actual repository subpath. Bookmark storage remains per browser and origin; localhost selections do not transfer automatically to the HTTPS site or another device. No account synchronization or offline support is claimed.
+
+Publication completed successfully through Actions run https://github.com/CSProfKGD/neurips2026-sydney/actions/runs/47557812193 (app commit5a93d36). CI passed all20 domain/source tests and all36 browser tests, then production build and Pages deployment. The independent reviewer verified the actual HTTPS site in isolated WebKit portrait and landscape: saving an uncurated paper, My Schedule, reload, new-tab direct schedule link, removal and removal persistence all passed. Logo, JSON data, JS and CSS returned200 under the real repository subpath, with no page errors or horizontal overflow. Final app link: https://csprofkgd.github.io/neurips2026-sydney/ . The Expo-day entry link is https://csprofkgd.github.io/neurips2026-sydney/#/day/2026-12-06 . No physical iPhone hardware test is claimed. Documentation-only follow-up commits do not change deployed application assets.

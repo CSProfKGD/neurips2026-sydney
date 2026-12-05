@@ -6,7 +6,7 @@ Build and maintain a personalized NeurIPS 2026 conference companion for a comput
 
 Include Sydney conference content only. Verify each event's Sydney location or inclusion in the official Sydney program. Exclude Atlanta-only, Paris-only, and online-only activities from the dashboard. A paper's acceptance at NeurIPS does not establish that it has a Sydney presentation. Keep events with an unverified conference site out of published recommendations until their site is established. A broadcast explicitly listed as part of the Sydney program may be included with its attendance format stated.
 
-The dashboard is implemented locally. Read the current status and validation results in CONTEXT.md before continuing. GitHub Pages deployment is prepared; the repository has no remote or published URL yet. Follow the user's active request and preserve their live preview choices.
+The dashboard is implemented locally. Read the current status and validation results in CONTEXT.md before continuing. GitHub Pages uses the CSProfKGD/neurips2026-sydney repository and https://csprofkgd.github.io/neurips2026-sydney/ . Deployment runs through the existing GitHub Actions workflow. Follow the user's active request and preserve their live preview choices.
 
 ## Architecture
 

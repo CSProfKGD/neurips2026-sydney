@@ -4,6 +4,10 @@ A personalized, static NeurIPS 2026 guide for a computer vision professor attend
 
 The app offers daily briefings and top picks, chronological alternatives, posters grouped by session and topic, workshop highlights, speaker profiles, networking events, program search across all Sydney days, filters, bookmarks, and My Schedule. All displayed times and day boundaries use `Australia/Sydney` (AEDT during this conference). The top-right light/dark toggle dissolves between themes and honours reduced-motion preferences. The generated “CSProfKGD @ NeurIPS2026” wordmark is non-interactive; its PNG and generation prompt are in `public/brand/`.
 
+Live app: https://csprofkgd.github.io/neurips2026-sydney/
+
+Bookmarks stay in local storage for this browser and site address. Localhost bookmarks do not automatically appear on the hosted site or another device.
+
 ## Run locally
 
 Use a standard Node.js 24 installation with npm. From the repository root:
@@ -71,7 +75,7 @@ For an explicit project subpath build:
 BASE_PATH=/your-repository/ npm run build
 ```
 
-With no `BASE_PATH`, Vite uses relative asset paths. Conference data is emitted as static JSON assets and loaded using base-aware URLs. The repository has no configured remote or published URL yet; deployment is prepared but has not been performed.
+With no `BASE_PATH`, Vite uses relative asset paths. Conference data is emitted as static JSON assets and loaded using base-aware URLs. Repository: https://github.com/CSProfKGD/neurips2026-sydney . GitHub Pages is configured at https://csprofkgd.github.io/neurips2026-sydney/ using GitHub Actions.
 
 ## Coverage and handoff
 
