@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.cache/
+.DS_Store
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+!.env.example
+.sites-runtime/
+
+# Reproducible teaser intermediates and full-length production music source
+teaser/output/*-frames/
+teaser/assets/music-candidate-web.mp3
+teaser/assets/iphone-imported.blend
+teaser/assets/*.blend1
+
+# Reproducible commercial frame sequences and full-length licensed music source
+commercial30/output/*-frames/
+commercial30/assets/electrodoodle-source.mp3
+commercial30/assets/tiger-rhythm-source.*
+commercial30/references/*-study.mp4

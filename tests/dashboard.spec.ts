@@ -1,0 +1,113 @@
+import {test,expect} from '@playwright/test';
+test.beforeEach(async({page})=>{await page.clock.setFixedTime(new Date('2026-12-03T15:00:00Z'));await page.goto('./#/day/2026-12-08');await expect(page.getByRole('heading',{name:'Worth making time for.'})).toBeVisible();});
+test('daily sections, invited talks and Sydney-only navigation',async({page})=>{
+ await page.getByRole('tab',{name:'Invited talks',exact:true}).click();
+ await expect(page.getByRole('heading',{name:'Main-conference invited talks.'})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Scaling Experience in the Wild: Building the Industrial Learning Loop',exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Why and How to Bridge the Growing Divide in the Two Cultures',exact:true})).toBeVisible();
+ await expect(page.getByText('09:00–10:00',{exact:true}).first()).toBeVisible();
+ await page.getByRole('link',{name:/Wed 9 Conference/}).click();await page.getByRole('tab',{name:'Invited talks',exact:true}).click();
+ await expect(page.getByRole('button',{name:'To score or not to score',exact:true})).toBeVisible();
+ await page.getByRole('tab',{name:'Posters',exact:true}).click();await expect(page.getByRole('heading',{name:'Your poster shortlist.'})).toBeVisible();
+ await expect(page.locator('body')).not.toContainText('Atlanta');
+});
+test('combined search and filters recover from an empty result',async({page})=>{
+ await page.getByRole('tab',{name:'Itinerary',exact:true}).click();
+ await page.getByRole('textbox',{name:'Search events'}).fill('EpicWorldModel');
+ await expect(page.locator('.event-list .event-card')).toHaveCount(1);
+ await page.getByRole('button',{name:'Filters',exact:true}).click();
+ await page.getByLabel('Presentation type',{exact:true}).selectOption('Poster');
+ await page.getByLabel('Priority',{exact:true}).selectOption('Must see');
+ await expect(page.locator('.event-list .event-card')).toHaveCount(1);
+ await page.getByRole('button',{name:'3D & 4D',exact:true}).first().click();
+ await expect(page.getByRole('heading',{name:'No matching events'})).toBeVisible();
+ await page.getByRole('button',{name:'Clear filters, keep search',exact:true}).click();
+ await expect(page.getByRole('textbox',{name:'Search events'})).toHaveValue('EpicWorldModel');
+ await expect(page.locator('.event-list .event-card')).toHaveCount(1);
+ await page.getByRole('button',{name:'Clear search',exact:true}).click();
+ await expect(page.getByRole('tab',{name:'Itinerary',exact:true})).toHaveAttribute('aria-selected','true');
+ await page.getByRole('button',{name:'3D & 4D',exact:true}).first().click();
+ await page.getByLabel('Presentation type',{exact:true}).selectOption('Social');
+ await page.getByRole('tab',{name:'Overview',exact:true}).click();
+ await expect(page.getByText('No talks or sessions match your search and filters.',{exact:true})).toBeVisible();
+ await expect(page.getByText('No curated posters match your search and filters.',{exact:true})).toBeVisible();
+ await expect(page.getByText('No networking picks match your search and filters.',{exact:true})).toBeVisible();
+ await expect(page.locator('.timeline')).toHaveCount(0);
+ await page.getByRole('button',{name:'Reset filters',exact:true}).click();
+ await expect(page.locator('.top-picks .event-card').first()).toBeVisible();
+});
+test('bookmarks survive a reload and surface competing oral sessions',async({page})=>{
+ const titles=['Orals 1A Multimodal & Visual Reasoning','Orals 1B Interpretability & Analysis of Neural Networks'];
+ for(const title of titles)await page.getByRole('button',{name:`Save ${title}`,exact:true}).first().click();
+ await page.getByRole('link',{name:/My Schedule/}).click();
+ await expect(page.getByText('1 overlapping pair in your schedule',{exact:true})).toBeVisible();
+ await page.reload();await expect(page.locator('.event-list .event-card')).toHaveCount(2);
+ await page.getByRole('button',{name:`Unsave ${titles[0]}`,exact:true}).first().click();
+ await expect(page.locator('.event-list .event-card')).toHaveCount(1);await expect(page.getByText('1 overlapping pair in your schedule',{exact:true})).toHaveCount(0);
+});
+test('theme toggle uses a dissolve, persists, and respects reduced motion',async({page})=>{
+ const initial=await page.locator('html').getAttribute('data-theme');
+ await page.getByRole('button',{name:`Switch to ${initial==='light'?'dark':'light'} mode`}).click();
+ await expect(page.locator('html')).toHaveAttribute('data-theme',initial==='light'?'dark':'light');
+ const animation=await page.evaluate(()=>({duration:getComputedStyle(document.documentElement,'::view-transition-new(root)').animationDuration,snapshot:!!document.querySelector('.theme-snapshot'),native:typeof document.startViewTransition==='function'}));
+ expect(animation.native?parseFloat(animation.duration)>0:animation.snapshot).toBe(true);
+ await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme',initial==='light'?'dark':'light');
+ await page.emulateMedia({reducedMotion:'reduce'});await page.getByRole('button',{name:`Switch to ${initial} mode`}).click();await expect(page.locator('html')).toHaveAttribute('data-theme',initial!);
+});
+test('details are keyboard dismissible and layout stays within the viewport',async({page})=>{
+ await expect(page.getByRole('img',{name:'CSProfKGD @ NeurIPS2026',exact:true})).toBeVisible();
+ expect(await page.getByRole('img',{name:'CSProfKGD @ NeurIPS2026',exact:true}).evaluate((image:HTMLImageElement)=>image.complete&&image.naturalWidth>0)).toBe(true);
+ await page.locator('.top-picks .details-button').first().click();await expect(page.getByRole('dialog')).toBeVisible();await expect(page.getByRole('link',{name:'Official listing',exact:true})).toHaveAttribute('href',/^https:\/\/neurips.cc\//);
+ await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0);
+ const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);expect(overflow).toBe(false);
+ await page.getByRole('link',{name:'Today',exact:true}).click();await expect(page.getByText(/The conference runs December 6–12/)).toBeVisible();
+});
+test('program search finds author and title matches from real data',async({page})=>{
+ await page.goto('./#/program');await page.getByRole('textbox',{name:'Search events'}).fill('EpicWorldModel');await expect(page.locator('.event-list .event-card')).toHaveCount(1);
+ await page.getByRole('textbox',{name:'Search events'}).fill('Bowen Feng');await expect(page.locator('.event-list .event-card').first()).toContainText('EpicWorldModel');
+});
+test('branding is non-interactive and the daily guide remembers its selected day',async({page})=>{
+ await page.getByRole('link',{name:/Wed 9 Conference/}).click();
+ await page.getByRole('img',{name:'CSProfKGD @ NeurIPS2026',exact:true}).click();
+ await expect(page).toHaveURL(/#\/day\/2026-12-09$/);
+ await page.getByRole('link',{name:/My Schedule/}).click();await page.reload();
+ await page.getByRole('img',{name:'CSProfKGD @ NeurIPS2026',exact:true}).click();await expect(page).toHaveURL(/#\/schedule$/);
+ await page.getByRole('link',{name:'Daily guide',exact:true}).click();
+ await expect(page).toHaveURL(/#\/day\/2026-12-09$/);await expect(page.getByRole('link',{name:/Wed 9 Conference/})).toHaveAttribute('aria-current','date');
+});
+test('mobile briefing expands without pushing the first recommendation below the screen',async({page})=>{
+ const toggle=page.getByRole('button',{name:'Read full briefing',exact:true});
+ if(!(await toggle.isVisible()))return;
+ await expect(page.locator('#briefing-copy')).toBeHidden();
+ const firstCard=await page.locator('.top-picks .event-card').first().boundingBox();
+ const viewport=page.viewportSize();
+ if(viewport&&viewport.height>700)expect(firstCard!.y+120).toBeLessThan(viewport.height);
+ await toggle.click();await expect(page.locator('#briefing-copy')).toBeVisible();
+ await page.getByRole('button',{name:'Less briefing',exact:true}).click();await expect(page.locator('#briefing-copy')).toBeHidden();
+});
+
+test('daily search finds uncurated papers and authors across Sydney days',async({page})=>{
+ await page.getByRole('link',{name:/Thu 10 Conference/}).click();
+ const search=page.getByRole('textbox',{name:'Search events'});
+ await search.fill('Cross-Model Circuit Discovery');
+ await expect(page.locator('.event-list .event-card')).toHaveCount(1);
+ await expect(page.locator('.event-list')).toContainText('Tuesday 8 December');
+ await expect(page.locator('.event-list')).toContainText('Cross-Model Circuit Discovery');
+ await search.fill('DERPANIS');
+ await expect(page.locator('.event-list .event-card')).toHaveCount(2);
+ for(const card of await page.locator('.event-list .event-card').all())await expect(card.locator('.people-line').last()).toContainText('Kosta Derpanis');
+ await expect(page.locator('.event-list')).toContainText('Cross-Model Circuit Discovery');
+ await expect(page.locator('.event-list')).toContainText('AVIS: Adaptive Test-Time Scaling');
+ await expect(page.locator('.event-list')).not.toContainText('HalluciText');
+ await page.locator('.event-list .details-button').first().click();
+ await expect(page.getByRole('dialog')).toContainText('Kosta Derpanis');
+ await page.keyboard.press('Escape');
+ await search.fill('nothing-matches-this-query');
+ await expect(page.getByRole('heading',{name:'No matching events'})).toBeVisible();
+ await expect(page.getByText('Try a different title, author or keyword, or clear any active filters.',{exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Reset search',exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Clear search',exact:true}).click();
+ await expect(page).toHaveURL(/#\/day\/2026-12-10$/);
+ await expect(page.getByRole('link',{name:/Thu 10 Conference/})).toHaveAttribute('aria-current','date');
+ await expect(page.getByRole('tab',{name:'Overview',exact:true})).toBeVisible();
+});

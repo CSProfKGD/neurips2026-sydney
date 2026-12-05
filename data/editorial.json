@@ -1,0 +1,1428 @@
+{
+  "recommendations": [
+    {
+      "eventId": "n26-180194",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Multimodal"
+      ],
+      "reason": "A training-free approach to spatially grounded shape and object encoding: a useful bridge between geometric representations and foundation-model interfaces."
+    },
+    {
+      "eventId": "n26-180221",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Multimodal"
+      ],
+      "reason": "Sony’s workshop connects audio-visual foundation models with creator protection, including live demos and direct discussion with speakers."
+    },
+    {
+      "eventId": "n26-180204",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "World models"
+      ],
+      "reason": "Focuses on 3D reasoning inside foundational robotics models, connecting geometric scene understanding with embodied decision-making."
+    },
+    {
+      "eventId": "n26-180213",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "Video"
+      ],
+      "reason": "Examines the image-to-language-to-image loop through holistic visual descriptions, relevant to how multimodal representations preserve scene information."
+    },
+    {
+      "eventId": "n26-180238",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "World models"
+      ],
+      "reason": "A live VLA demo focused on detecting failure and recovering, offering concrete failure cases for reliable perception-action models."
+    },
+    {
+      "eventId": "n26-180208",
+      "priority": "Worth exploring",
+      "topics": [
+        "Multimodal",
+        "Beyond your lens"
+      ],
+      "reason": "Looks at the latency and efficiency constraints of deploying multimodal models on devices, an applied counterpoint to representation and generation research."
+    },
+    {
+      "eventId": "n26-137742",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "World models"
+      ],
+      "reason": "Interventional representations connect causal explanations with action-conditioned prediction. The tutorial explicitly covers temporal and multi-view settings and planning."
+    },
+    {
+      "eventId": "n26-137741",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "3D & 4D"
+      ],
+      "reason": "Yi Ma, Qing Qu and Peng Wang present low-dimensional models of deep representations, a mathematical perspective on structure in visual features. The collected listing has no abstract."
+    },
+    {
+      "eventId": "n26-137736",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Beyond your lens"
+      ],
+      "reason": "Uses realistic physical-AI experiments to expose weak baselines, unstable confidence intervals and benchmark shortcuts, useful when evaluating world-model planning claims."
+    },
+    {
+      "eventId": "n26-137733",
+      "priority": "Highly recommended",
+      "topics": [
+        "Beyond your lens",
+        "Multimodal"
+      ],
+      "reason": "Shows how ranking robustness, dataset composition and redundant benchmarks can change conclusions about foundation models, directly useful for designing convincing evaluations."
+    },
+    {
+      "eventId": "n26-137696",
+      "priority": "Worth exploring",
+      "topics": [
+        "Video",
+        "Beyond your lens"
+      ],
+      "reason": "Stefano Ermon and colleagues connect diffusion foundations with scalable diffusion LLMs. A complementary theory session for a video-generation researcher; detailed abstract unavailable."
+    },
+    {
+      "eventId": "n26-180654",
+      "priority": "Highly recommended",
+      "topics": [
+        "Beyond your lens"
+      ],
+      "reason": "The official welcome reception is a practical opportunity to reconnect with vision and multimodal colleagues before main-conference presentations begin. Venue details remain unlisted."
+    },
+    {
+      "eventId": "n26-178413",
+      "priority": "Worth exploring",
+      "topics": [
+        "Beyond your lens",
+        "World models"
+      ],
+      "reason": "Tie-Yan Liu discusses industrial learning loops, including physical experiments and models trained from experience: an outside-your-field view of closed-loop learning."
+    },
+    {
+      "eventId": "n26-176396",
+      "priority": "Must see",
+      "topics": [
+        "Multimodal",
+        "3D & 4D"
+      ],
+      "reason": "A flagship oral session on latent cross-modal reasoning, visual chain-of-thought, relative pose and verifiable geometry. It directly intersects multimodal reasoning and spatial understanding."
+    },
+    {
+      "eventId": "n26-176397",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Pairs weight-space interpretability with visual interaction decomposition and sparse autoencoders for Earth embeddings. This is the strongest Tuesday oral alternative for your interpretability focus."
+    },
+    {
+      "eventId": "n26-176398",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Embodied-agent orals cover VLA adaptation, memory reconciliation and human-aware manipulation, connecting multimodal representations to action and robustness."
+    },
+    {
+      "eventId": "n26-150907",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Stochastic JEPA predictions model multiple possible futures under occlusion, then use predictive uncertainty to guide exploration. A direct link between latent dynamics and planning."
+    },
+    {
+      "eventId": "n26-148543",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Interpretability"
+      ],
+      "reason": "Separates semantic anchoring heads from motion heads in autoregressive video diffusion. The mechanistic finding makes this unusually relevant to both your interpretability and generation interests."
+    },
+    {
+      "eventId": "n26-152426",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Addresses long-rollout visual persistence by keeping compressed KV memory addressable beyond the training horizon. LoopBench tests whether a model can recover a previously visited scene."
+    },
+    {
+      "eventId": "n26-150674",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "3D & 4D"
+      ],
+      "reason": "Object-aligned tokens retain identity through motion, deformation and occlusion, providing a compact alternative to fixed patch tokens for latent video generation."
+    },
+    {
+      "eventId": "n26-152045",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Pose-free streaming Gaussian reconstruction uses persistent scene memory and delayed modeling to reduce forgetting and preserve geometry over long sequences."
+    },
+    {
+      "eventId": "n26-149391",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "World models"
+      ],
+      "reason": "Uses 3D point-track completion as pretraining for transferable dynamics without robot action labels, connecting geometric video structure with downstream control."
+    },
+    {
+      "eventId": "n26-149881",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "World models"
+      ],
+      "reason": "Combines learned particle dynamics with visible and initially invisible motion fields to inject explicit 3D physical priors into video synthesis."
+    },
+    {
+      "eventId": "n26-139832",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "World models"
+      ],
+      "reason": "Measures physical quantities and conservation relationships in generated videos, helping distinguish plausible-looking motion from quantitatively correct dynamics."
+    },
+    {
+      "eventId": "n26-152177",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Jointly predicts video pixels and foundation-model features to combine geometric, semantic and temporal constraints, rather than relying on one form of world knowledge."
+    },
+    {
+      "eventId": "n26-180829",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Multimodal"
+      ],
+      "reason": "A Sydney social devoted to generative AI and the creator economy: a setting to discuss how visual-generation research reaches creative practice."
+    },
+    {
+      "eventId": "n26-178415",
+      "priority": "Worth exploring",
+      "topics": [
+        "Beyond your lens",
+        "World models"
+      ],
+      "reason": "Satinder Singh argues for long-horizon reward design. A useful conceptual challenge for world models that optimize action outcomes rather than only predictive fidelity."
+    },
+    {
+      "eventId": "n26-178416",
+      "priority": "Worth exploring",
+      "topics": [
+        "Beyond your lens"
+      ],
+      "reason": "Cheng Soon Ong questions what a scalar score can capture, with adaptive experimental design examples. A complementary perspective for video and world-model evaluation."
+    },
+    {
+      "eventId": "n26-176402",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Brings together promptable animal reconstruction, Gaussian-splat behavioral features, looped multi-view transformers and video models aligned with human social perception."
+    },
+    {
+      "eventId": "n26-155397",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Reconstructs temporally consistent 4D Gaussian primitives from monocular videos in a feed-forward pass, directly targeting dynamic novel-view synthesis without per-scene optimization."
+    },
+    {
+      "eventId": "n26-148633",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "3D & 4D"
+      ],
+      "reason": "Models the world in a geometry foundation model’s latent space instead of RGB, with camera-aware attention and sparse-view extrapolation. A particularly direct bridge between your 3D and world-model interests."
+    },
+    {
+      "eventId": "n26-156118",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "3D & 4D"
+      ],
+      "reason": "Sparse autoencoder neural operators represent concepts as functions over a domain. Vision experiments test localized, multiscale features rather than treating each concept as a scalar."
+    },
+    {
+      "eventId": "n26-149762",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Self-supervised Gaussian reconstruction from sparse calibrated animal videos yields viewpoint-invariant features for pose and neural encoding, connecting 3D pretraining with behavior understanding."
+    },
+    {
+      "eventId": "n26-155695",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Repurposes pretrained video diffusion for dense 3D tracking, comparing trajectory-video representations and adapting a frozen Wan backbone with LoRA."
+    },
+    {
+      "eventId": "n26-149421",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Controlled probes across 25 vision transformers distinguish shape-based figure-ground cues from superficial texture, a concrete study of what visual representations encode."
+    },
+    {
+      "eventId": "n26-153562",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Transfers visual explanation capability to vision-language-based ViTs through task arithmetic, with faithfulness checks and control vectors that matter for evaluating explanations."
+    },
+    {
+      "eventId": "n26-154333",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Infers learned behaviors directly from LoRA weights, including hidden behavioral changes, while documenting hallucination limits. A complementary weight-space approach beyond activation probes."
+    },
+    {
+      "eventId": "n26-149277",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Interpretability"
+      ],
+      "reason": "Uses human similarity judgments to reshape video embedding geometry and recover social-perception structure missing from pretrained V-JEPA and other visual encoders."
+    },
+    {
+      "eventId": "n26-151833",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Shares motion and visual representations between scene generation and driving planning, with a future-aware rewarder that uses predicted latent information at inference."
+    },
+    {
+      "eventId": "n26-180833",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "Video"
+      ],
+      "reason": "A hands-on multimodal AI social centered on virtual-idol creation, offering conversations across visual generation, audio and interactive creative systems."
+    },
+    {
+      "eventId": "n26-178417",
+      "priority": "Worth exploring",
+      "topics": [
+        "Beyond your lens"
+      ],
+      "reason": "Shannon Vallor examines how generative AI changes ownership and production of knowledge, a broader lens on the social consequences of the models your field builds."
+    },
+    {
+      "eventId": "n26-178418",
+      "priority": "Highly recommended",
+      "topics": [
+        "Beyond your lens",
+        "World models"
+      ],
+      "reason": "José Hernández-Orallo moves beyond aggregate scores toward capability profiles and task demands, a useful framework for evaluating world models and multimodal agents."
+    },
+    {
+      "eventId": "n26-176407",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Beyond your lens"
+      ],
+      "reason": "Diffusion and generative-modeling orals connect stochastic flow maps, noise design, controllable post-training and visual pretraining quality."
+    },
+    {
+      "eventId": "n26-155864",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Jointly tackles dynamics, multi-view input and unknown camera poses in feed-forward 4D Gaussians, using motion decomposition to supervise geometry without accurate poses."
+    },
+    {
+      "eventId": "n26-153223",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Shows that the same concept can occupy different image and text feature directions in sparse autoencoders. A direct challenge to assumptions in multimodal mechanistic interpretability."
+    },
+    {
+      "eventId": "n26-152207",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Interpretability"
+      ],
+      "reason": "Studies when LeJEPA linearly identifies latent state and supports latent planning, with explicit distributional assumptions. A theoretical counterpart to empirical world-model claims."
+    },
+    {
+      "eventId": "n26-148481",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "3D & 4D"
+      ],
+      "reason": "Bridges video latents with renderable 4D Gaussian primitives to combine appearance realism with persistent scene geometry, meeting three of your core research directions."
+    },
+    {
+      "eventId": "n26-154303",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Interpretability"
+      ],
+      "reason": "Replaces repeated reconstruction-transformer depth with a looped shared block and an inference-time iteration knob, linking architectural redundancy to efficient multi-view reconstruction."
+    },
+    {
+      "eventId": "n26-155215",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "A causal streaming transformer maintains camera motion, geometry and object identity together, addressing temporally consistent instance-level 4D understanding."
+    },
+    {
+      "eventId": "n26-152766",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Generates native 4D Gaussian scenes using temporally structured latents that separate coarse geometry from appearance, targeting consistency across both time and viewpoint."
+    },
+    {
+      "eventId": "n26-150572",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Couples explicit dynamic Gaussians with implicit signed-distance fields to improve temporally consistent surfaces and reduce geometric ambiguity from photometric training."
+    },
+    {
+      "eventId": "n26-139519",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "3D & 4D"
+      ],
+      "reason": "Multi-camera questions are constructed to be unanswerable from one view, probing 4D continuity, cross-view identity and temporal alignment rather than single-frame shortcuts."
+    },
+    {
+      "eventId": "n26-148341",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Multimodal"
+      ],
+      "reason": "Distills multi-view geometric knowledge into single-view visual features while preserving semantic alignment, connecting foundation representations with 3D consistency."
+    },
+    {
+      "eventId": "n26-149772",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Adds a weight-based account of SAE feature roles and targeted ablation interventions, a methodological check against interpreting activation patterns alone."
+    },
+    {
+      "eventId": "n26-155674",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D"
+      ],
+      "reason": "Promptable single-image multi-animal reconstruction uses keypoints and masks to resolve occluded and crowded scenes, extending geometric reconstruction beyond isolated objects."
+    },
+    {
+      "eventId": "n26-137517",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Centers the limits of controllable video world models for robotics: physical accuracy, spatiotemporal consistency, missing sensing modalities and planning in imagination."
+    },
+    {
+      "eventId": "n26-137511",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Brings video generation, latent dynamics and 3D/contact reasoning together, with explicit debates on pixels versus latents and how to evaluate actionable physical models."
+    },
+    {
+      "eventId": "n26-137518",
+      "priority": "Must see",
+      "topics": [
+        "Multimodal",
+        "Interpretability"
+      ],
+      "reason": "Treats visual grounding and faithful reasoning as core design principles for VLMs and VLAs, including hallucination, evidence alignment and robust embodied interaction."
+    },
+    {
+      "eventId": "n26-137527",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Focuses on falsifiability, causal evidence and experimental design for interpretability. Its breakout format offers a chance to discuss methods that could transfer from LLMs to vision."
+    },
+    {
+      "eventId": "n26-137485",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "3D & 4D"
+      ],
+      "reason": "Connects equivariance, sparsity and geometric mechanistic interpretability with neural representations, a mathematical complement to empirical vision interpretability."
+    },
+    {
+      "eventId": "n26-137526",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Asks how to define and measure physical understanding separately from visual realism, particularly for contact-rich manipulation and long-horizon decisions."
+    },
+    {
+      "eventId": "n26-137514",
+      "priority": "Worth exploring",
+      "topics": [
+        "World models",
+        "Beyond your lens"
+      ],
+      "reason": "Extends temporal foundation models beyond forecasting into counterfactual rollouts and action-conditioned prediction, offering a broader view from irregular time-series domains."
+    },
+    {
+      "eventId": "n26-180684",
+      "priority": "Highly recommended",
+      "topics": [
+        "Beyond your lens"
+      ],
+      "reason": "The workshop reception brings together the communities you will be moving between: world models, embodied vision and interpretability. The public calendar does not specify a room."
+    },
+    {
+      "eventId": "n26-137499",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Moves beyond frozen video predictors to memory, adaptation and model revision after new experience, directly relevant to persistent and interactive world models."
+    },
+    {
+      "eventId": "n26-137484",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "World models"
+      ],
+      "reason": "Targets the shared interface between spatially grounded multimodal agents and video world models, with object permanence, spatial memory and long-horizon consistency at its center."
+    },
+    {
+      "eventId": "n26-137521",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Examines whether robotics foundation models can generalize without task-specific fine-tuning, with cross-embodiment data and multimodal reasoning as central questions."
+    },
+    {
+      "eventId": "n26-137512",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "Video"
+      ],
+      "reason": "Studies streaming video, gaze, turn-taking and cross-modal timing under hard latency budgets, a distinct research direction beyond offline multimodal generation."
+    },
+    {
+      "eventId": "n26-137494",
+      "priority": "Worth exploring",
+      "topics": [
+        "Interpretability",
+        "Beyond your lens"
+      ],
+      "reason": "Tests how explanations of climate foundation models can remain physically consistent and useful for scientific trust, a complementary application of interpretable representations."
+    },
+    {
+      "eventId": "n26-137501",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Connects continual learning with foundation models and embodied agents, complementing the adaptive-world-model questions elsewhere on Saturday."
+    },
+    {
+      "eventId": "n26-robowm-grauman",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "World models"
+      ],
+      "reason": "Kristen Grauman’s work on egocentric perception and embodied learning makes this a strong opportunity to connect video representations with robot world models."
+    },
+    {
+      "eventId": "n26-robowm-zhao",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Distinguishes what should be learned in advance from what should be computed online, a concrete challenge to deploying video-based world models for action."
+    },
+    {
+      "eventId": "n26-robowm-liang",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "Beyond your lens"
+      ],
+      "reason": "Extends your multimodal interests beyond vision-language into touch and smell, showing which representation questions transfer across very different sensors."
+    },
+    {
+      "eventId": "n26-robowm-lin",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Tsung-Yi Lin connects Cosmos, large-scale human video and neural simulation with policy learning, spanning your video, multimodal and world-model interests."
+    },
+    {
+      "eventId": "n26-robowm-demo",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Discuss working world-model systems with researchers during demos, an opportunity for deeper technical conversations beyond formal talks."
+    },
+    {
+      "eventId": "n26-robowm-panel",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "A chance to compare positions on physical accuracy, sensing beyond vision and the limits of imagined rollouts across the workshop’s research community."
+    },
+    {
+      "eventId": "n26-vlm-grauman",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "World models"
+      ],
+      "reason": "An invited vision researcher in a workshop about grounding and faithfulness, connecting embodied video understanding with reliable multimodal reasoning."
+    },
+    {
+      "eventId": "n26-vlm-li",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "World models"
+      ],
+      "reason": "Manling Li’s multimodal intelligence research is relevant to grounding language and visual evidence in interactive, real-world systems."
+    },
+    {
+      "eventId": "n26-vlm-tan",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "World models"
+      ],
+      "reason": "A discussion format for connecting reliable perception and grounding with embodied learning and robotics deployment."
+    },
+    {
+      "eventId": "n26-world-debate",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Directly compares interpretable visual rollouts with compact latent dynamics, a central tradeoff joining your video and world-model research."
+    },
+    {
+      "eventId": "n26-world-panel",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Beyond your lens"
+      ],
+      "reason": "Focuses on physical correctness and downstream control utility, offering a counterpart to purely perceptual metrics for generated video."
+    },
+    {
+      "eventId": "n26-178414",
+      "priority": "Worth exploring",
+      "topics": [
+        "Beyond your lens"
+      ],
+      "reason": "Barbara E Engelhardt’s Sydney invited talk addresses the divide between two research cultures. Included for complete main-stage coverage; its collected official listing has no abstract, so a more specific research connection is not yet verified."
+    }
+  ],
+  "events": [
+    {
+      "id": "n26-robowm-grauman",
+      "title": "Invited talk · Kristen Grauman",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 510,
+      "end": 540,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [
+        "Kristen Grauman"
+      ],
+      "description": "An invited contribution to Robot Learning with World Models. The organizer has not yet published the talk title or abstract.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/181118",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-robowm-zhao",
+      "title": "Making Robot Foundation Models Fast",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 690,
+      "end": 720,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [
+        "Hang Zhao"
+      ],
+      "description": "Examines real-time execution, world-action models that avoid video generation at execution, selective VLA reasoning and streaming action tokenization.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/180243",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-robowm-liang",
+      "title": "Explorations in Tactile and Olfactory Sensing",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 840,
+      "end": 870,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [
+        "Paul Liang"
+      ],
+      "description": "Explores tactile and olfactory perception, multimodal interaction and how new sensory modalities expand robotics and human-centered AI.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/180848",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-robowm-lin",
+      "title": "Physical AI Learns across Language, Vision, and Action",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 870,
+      "end": 900,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [
+        "Tsung-Yi Lin"
+      ],
+      "description": "Connects world foundation models, human video, robot demonstrations and neural simulation for policy evaluation and refinement.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/179550",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-robowm-demo",
+      "title": "Robot world models · Demo & networking",
+      "date": "2026-12-11",
+      "type": "Networking",
+      "start": 915,
+      "end": 975,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [],
+      "description": "An organizer-listed demo and networking session, including an on-site NVIDIA Cosmos demo.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137517",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-robowm-panel",
+      "title": "Robot Learning with World Models · Panel discussion",
+      "date": "2026-12-11",
+      "type": "Panel",
+      "start": 975,
+      "end": 1020,
+      "room": "Parkside 2",
+      "poster": null,
+      "people": [],
+      "description": "Closing panel listed on the organizer agenda. Individual panelists are not specified in the collected schedule.",
+      "session": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+      "parentId": "n26-137517",
+      "site": "Sydney",
+      "status": "confirmed",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137517",
+      "projectUrl": "https://robowm-ws.github.io/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://robowm-ws.github.io/",
+          "retrievedAt": "2026-12-03T13:43:08.610Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:53:11.730880+00:00",
+          "sydneyEvidence": "Signed-in official Sydney workshop schedule checked through the browser. Displayed America/Toronto starts converted to Australia/Sydney."
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/workshop/137517",
+          "retrievedAt": "2026-12-03T13:55:34.648833+00:00",
+          "sydneyEvidence": "Rechecked the signed-in official agenda with Australia/Sydney selected. Displayed local starts: Kristen Grauman 08:30; Hang Zhao 11:30; Paul Liang 14:00; Tsung-Yi Lin 14:30; demos 15:15; panel 16:15."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Start rechecked directly in the official Sydney agenda with Australia/Sydney selected (AEDT). End time follows the organizer agenda.",
+      "bios": []
+    },
+    {
+      "id": "n26-vlm-grauman",
+      "title": "Workshop keynote · Kristen Grauman",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 625,
+      "end": 650,
+      "room": "C2.2 - C2.3",
+      "poster": null,
+      "people": [
+        "Kristen Grauman"
+      ],
+      "description": "Organizer-listed keynote. The specific title and abstract are not yet available.",
+      "session": "Grounded and Faithful Vision-Language Models for Real-World Deployment",
+      "parentId": "n26-137518",
+      "site": "Sydney",
+      "status": "tentative",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137518",
+      "projectUrl": "https://vlm4rwd.github.io/index.html",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://vlm4rwd.github.io/index.html",
+          "retrievedAt": "2026-12-03T13:43:08.716Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Organizer marks this schedule tentative. Reconfirm the time and title before attending.",
+      "bios": []
+    },
+    {
+      "id": "n26-vlm-li",
+      "title": "Workshop keynote · Manling Li",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 865,
+      "end": 890,
+      "room": "C2.2 - C2.3",
+      "poster": null,
+      "people": [
+        "Manling Li"
+      ],
+      "description": "Organizer-listed keynote. The specific title and abstract are not yet available.",
+      "session": "Grounded and Faithful Vision-Language Models for Real-World Deployment",
+      "parentId": "n26-137518",
+      "site": "Sydney",
+      "status": "tentative",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137518",
+      "projectUrl": "https://vlm4rwd.github.io/index.html",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://vlm4rwd.github.io/index.html",
+          "retrievedAt": "2026-12-03T13:43:08.716Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Organizer marks this schedule tentative. Reconfirm the time and title before attending.",
+      "bios": []
+    },
+    {
+      "id": "n26-vlm-tan",
+      "title": "Fireside chat · Jie Tan",
+      "date": "2026-12-11",
+      "type": "Workshop talk",
+      "start": 910,
+      "end": 940,
+      "room": "C2.2 - C2.3",
+      "poster": null,
+      "people": [
+        "Jie Tan"
+      ],
+      "description": "An organizer-listed fireside chat in the grounded vision-language workshop.",
+      "session": "Grounded and Faithful Vision-Language Models for Real-World Deployment",
+      "parentId": "n26-137518",
+      "site": "Sydney",
+      "status": "tentative",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137518",
+      "projectUrl": "https://vlm4rwd.github.io/index.html",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://vlm4rwd.github.io/index.html",
+          "retrievedAt": "2026-12-03T13:43:08.716Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Organizer marks this schedule tentative. Reconfirm the time and title before attending.",
+      "bios": []
+    },
+    {
+      "id": "n26-world-debate",
+      "title": "Pixels vs. latents",
+      "date": "2026-12-11",
+      "type": "Panel",
+      "start": 700,
+      "end": 740,
+      "room": "C4.1",
+      "poster": null,
+      "people": [],
+      "description": "An organizer-listed debate on whether physical world models should predict observable pixels or abstract latent state.",
+      "session": "World Models in Physical AI",
+      "parentId": "n26-137511",
+      "site": "Sydney",
+      "status": "tentative",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137511",
+      "projectUrl": "https://www.worldmodels-physicalai.com/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://www.worldmodels-physicalai.com/",
+          "retrievedAt": "2026-12-03T13:43:08.711Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Tentative organizer schedule; speaker assignments have not been published.",
+      "bios": []
+    },
+    {
+      "id": "n26-world-panel",
+      "title": "How should we evaluate world models for physical AI?",
+      "date": "2026-12-11",
+      "type": "Panel",
+      "start": 900,
+      "end": null,
+      "room": "C4.1",
+      "poster": null,
+      "people": [],
+      "description": "An organizer-listed panel on evaluation for physical world models. Panelists and the individual end time are not yet specified.",
+      "session": "World Models in Physical AI",
+      "parentId": "n26-137511",
+      "site": "Sydney",
+      "status": "tentative",
+      "officialUrl": "https://neurips.cc/virtual/2026/workshop/137511",
+      "projectUrl": "https://www.worldmodels-physicalai.com/",
+      "paperUrl": null,
+      "topics": [],
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/loc/sydney/calendar?filter_events=&filter_rooms=",
+          "retrievedAt": "2026-12-03T13:24:09.153Z"
+        },
+        {
+          "url": "https://www.worldmodels-physicalai.com/",
+          "retrievedAt": "2026-12-03T13:43:08.711Z",
+          "sydneyEvidence": "Organizer agenda identifies the Sydney workshop and conference date."
+        }
+      ],
+      "detailChecked": true,
+      "timingNote": "Tentative organizer schedule. End time and panelists are unavailable.",
+      "bios": []
+    }
+  ],
+  "speakers": [
+    {
+      "name": "Kristen Grauman",
+      "role": "Computer vision · UT Austin",
+      "connection": "Egocentric video, embodied perception and learning from visual experience. Two organizer agendas list Friday appearances.",
+      "eventIds": [
+        "n26-robowm-grauman",
+        "n26-vlm-grauman"
+      ],
+      "sourceUrl": "https://robowm-ws.github.io/"
+    },
+    {
+      "name": "Tsung-Yi Lin",
+      "role": "Physical AI · NVIDIA Research",
+      "connection": "COCO, feature pyramids and focal loss connect a long computer-vision track record with current world foundation models.",
+      "eventIds": [
+        "n26-robowm-lin"
+      ],
+      "sourceUrl": "https://robowm-ws.github.io/"
+    },
+    {
+      "name": "Hang Zhao",
+      "role": "Robotics · Tsinghua / Galaxea AI",
+      "connection": "The listed talk connects video-trained world-action models with the practical limits of real-time robot inference.",
+      "eventIds": [
+        "n26-robowm-zhao"
+      ],
+      "sourceUrl": "https://robowm-ws.github.io/"
+    },
+    {
+      "name": "Paul Liang",
+      "role": "Multisensory intelligence · MIT",
+      "connection": "Touch and smell broaden the multimodal representation questions beyond image and language inputs.",
+      "eventIds": [
+        "n26-robowm-liang"
+      ],
+      "sourceUrl": "https://robowm-ws.github.io/"
+    },
+    {
+      "name": "Manling Li",
+      "role": "Multimodal intelligence · Northwestern",
+      "connection": "An invited keynote at the grounded VLM workshop links multimodal reasoning with reliable physical-world evidence.",
+      "eventIds": [
+        "n26-vlm-li"
+      ],
+      "sourceUrl": "https://vlm4rwd.github.io/index.html"
+    },
+    {
+      "name": "Jie Tan",
+      "role": "Embodied learning · Google DeepMind",
+      "connection": "An organizer-listed fireside chat connects vision-language grounding with learning and acting in the physical world.",
+      "eventIds": [
+        "n26-vlm-tan"
+      ],
+      "sourceUrl": "https://vlm4rwd.github.io/index.html"
+    },
+    {
+      "name": "Gerard Pons-Moll",
+      "role": "3D vision · University of Tübingen",
+      "connection": "Listed as an invited speaker in World Models in Physical AI. The agenda has not assigned an individual talk time.",
+      "eventIds": [
+        "n26-137511"
+      ],
+      "sourceUrl": "https://www.worldmodels-physicalai.com/"
+    },
+    {
+      "name": "Jan Eric Lenssen",
+      "role": "Visual representations · Saarland / MPI-INF",
+      "connection": "Listed as an invited speaker at the physical-AI world-model workshop; particularly relevant to structured video and geometric representations.",
+      "eventIds": [
+        "n26-137511"
+      ],
+      "sourceUrl": "https://www.worldmodels-physicalai.com/"
+    },
+    {
+      "name": "Danijar Hafner",
+      "role": "World models · Google DeepMind",
+      "connection": "An invited speaker in the physical-AI workshop, relevant to learning and planning with predictive latent models. Individual time is unassigned.",
+      "eventIds": [
+        "n26-137511"
+      ],
+      "sourceUrl": "https://www.worldmodels-physicalai.com/"
+    },
+    {
+      "name": "Been Kim",
+      "role": "Interpretability · Google DeepMind",
+      "connection": "Listed as an invited speaker at Interpretability as a Science, a methods-focused complement to vision and multimodal interpretation.",
+      "eventIds": [
+        "n26-137527"
+      ],
+      "sourceUrl": "https://interpscience.github.io/"
+    },
+    {
+      "name": "Yi Ma",
+      "role": "Representation learning",
+      "connection": "A tutorial presenter on low-dimensional models of deep representations, complementing your geometric and interpretability interests.",
+      "eventIds": [
+        "n26-137741"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/137741"
+    },
+    {
+      "name": "Tie-Yan Liu",
+      "role": "Main-conference invited speaker",
+      "connection": "Industrial learning loops connect real-world experiments with model improvement.",
+      "eventIds": [
+        "n26-178413"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178413"
+    },
+    {
+      "name": "Satinder Singh",
+      "role": "Main-conference invited speaker",
+      "connection": "Long-horizon reward design offers a complementary view of what predictive world models should support.",
+      "eventIds": [
+        "n26-178415"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178415"
+    },
+    {
+      "name": "Cheng Soon Ong",
+      "role": "Main-conference invited speaker",
+      "connection": "Adaptive experiment design and the limits of scalar scores broaden the evaluation conversation.",
+      "eventIds": [
+        "n26-178416"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178416"
+    },
+    {
+      "name": "José Hernández-Orallo",
+      "role": "Main-conference invited speaker",
+      "connection": "Capability profiles and task demands offer a framework for more informative model evaluation.",
+      "eventIds": [
+        "n26-178418"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178418"
+    },
+    {
+      "name": "Barbara E Engelhardt",
+      "role": "Main-conference invited speaker",
+      "connection": "Included as part of complete Sydney invited-talk coverage. The collected listing has no abstract; follow the official page for details.",
+      "eventIds": [
+        "n26-178414"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178414"
+    },
+    {
+      "name": "Shannon Vallor",
+      "role": "Main-conference invited speaker",
+      "connection": "Examines the effects of generative AI on human knowledge and its ownership, complementing the technical research program.",
+      "eventIds": [
+        "n26-178417"
+      ],
+      "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178417"
+    }
+  ],
+  "briefings": {
+    "2026-12-06": {
+      "title": "Start with geometry. Stay for generation.",
+      "text": "Use expo day to connect 3D reasoning, visual language and creative AI. Sony’s afternoon workshop and the evening robotics talk are the anchors.",
+      "note": "Several expo sessions run in parallel. Save your preferred route and keep an alternative."
+    },
+    "2026-12-07": {
+      "title": "Build the foundations for the week ahead.",
+      "text": "Physical-AI evaluation in the morning; causal representations or low-dimensional learning in the afternoon. Leave the evening open for the welcome reception.",
+      "note": "The two afternoon representation tutorials overlap. Choose the causal or geometric perspective."
+    },
+    "2026-12-08": {
+      "title": "Where seeing, reasoning and understanding meet.",
+      "text": "Start with latent world models and video-diffusion mechanisms at the posters. At 15:30, choose between visual reasoning and interpretability orals. There is no wrong fork.",
+      "note": "Poster session windows are flexible. The oral tracks are simultaneous alternatives."
+    },
+    "2026-12-09": {
+      "title": "A day for thinking in space and time.",
+      "text": "Look for 4D Gaussian reconstruction, geometry-first world models and functional sparse autoencoders. The 3D reconstruction oral session brings the threads together.",
+      "note": "Compare reconstruction quality, temporal consistency and what the learned features actually encode."
+    },
+    "2026-12-10": {
+      "title": "Persistent worlds. More faithful representations.",
+      "text": "The poster shortlist connects native 4D generation, streaming geometry and cross-modal SAE features. Pair it with a broader look at the future of AI evaluation.",
+      "note": "Several Thursday posters also have earlier oral presentations. Each occurrence keeps its own date and time."
+    },
+    "2026-12-11": {
+      "title": "Choose a home base. Keep your curiosity mobile.",
+      "text": "World models, robot learning, grounded VLMs and interpretability all compete for your attention. Pick a workshop base, then use the individual highlights for deliberate detours.",
+      "note": "Workshop highlights include official Sydney starts corroborated with the signed-in program. Other organizer schedules remain tentative where marked."
+    },
+    "2026-12-12": {
+      "title": "From static representations to worlds that keep learning.",
+      "text": "Continual World Models and Embodied Spatial Reasoning are the strongest anchors. Explore real-time multimodal agents for a different angle on temporal coherence.",
+      "note": "Full-day workshop windows overlap. Use the linked agendas to plan individual visits."
+    }
+  },
+  "discoveryIds": [
+    "n26-148543",
+    "n26-152045",
+    "n26-149881",
+    "n26-150674",
+    "n26-152177",
+    "n26-152426",
+    "n26-139832",
+    "n26-155397",
+    "n26-148633",
+    "n26-155695",
+    "n26-156118",
+    "n26-149421",
+    "n26-153562",
+    "n26-155864",
+    "n26-152861",
+    "n26-153223",
+    "n26-152207",
+    "n26-148481",
+    "n26-139519",
+    "n26-148341",
+    "n26-149772",
+    "n26-155215",
+    "n26-152766",
+    "n26-150572"
+  ],
+  "topPicks": {
+    "2026-12-06": [
+      "n26-180194",
+      "n26-180221",
+      "n26-180204"
+    ],
+    "2026-12-07": [
+      "n26-137736",
+      "n26-137742",
+      "n26-180654"
+    ],
+    "2026-12-08": [
+      "n26-150907",
+      "n26-176397",
+      "n26-176396"
+    ],
+    "2026-12-09": [
+      "n26-155397",
+      "n26-156118",
+      "n26-176402"
+    ],
+    "2026-12-10": [
+      "n26-153223",
+      "n26-148481",
+      "n26-152207"
+    ],
+    "2026-12-11": [
+      "n26-137517",
+      "n26-137527",
+      "n26-137518"
+    ],
+    "2026-12-12": [
+      "n26-137499",
+      "n26-137484",
+      "n26-137512"
+    ]
+  }
+}
