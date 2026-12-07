@@ -15,7 +15,7 @@ export default function EventCard({event:e,recommendation:r,saved,onSave,onOpen,
   {matchingHiddenPeople.length>0&&<p className="people-line">{matchingHiddenPeople.length===1?'Matched author':'Matched authors'}: {matchingHiddenPeople.join(' · ')}</p>}
   <div className="event-meta"><span><Clock3 size={14}/>{timeRange(e)}</span><span><MapPin size={14}/>{e.room||'Room to be confirmed'}{e.poster?` · #${e.poster}`:''}</span></div>
   {r&&<p className="reason">{r.reason}</p>}
-  <div className="card-bottom"><div className="tags">{topicTags(e).slice(0,2).map(t=><span key={t}>{t}</span>)}</div><button onClick={onOpen} className="text-button details-button">Details</button></div>
+  <div className="card-bottom"><div className="tags">{(r?.topics||topicTags(e)).slice(0,2).map(t=><span key={t}>{t}</span>)}</div><button onClick={onOpen} className="text-button details-button">Details</button></div>
   {conflict&&<div className="card-conflict">{conflict}</div>}
  </article>;
 }

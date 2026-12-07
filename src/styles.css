@@ -105,3 +105,5 @@ h2,.section-header h2{font-size:var(--text-section);line-height:1.35}
 }
 
 .lens-5{background:#a78eab}
+
+.oral-program{margin-top:28px}.oral-program>summary{min-height:44px;padding:12px 0;cursor:pointer;font-weight:600}.oral-program[open]>summary{margin-bottom:16px}

@@ -153,3 +153,13 @@ test('generative modeling is available as a topic and intersects with search',as
  await page.getByRole('textbox',{name:'Search events'}).fill('Disen-Forcing');
  await expect(page.locator('.event-list .event-card').first()).toContainText('Disen-Forcing');
 });
+
+test('Orals has a dedicated tab with sessions and individual papers',async({page})=>{
+ await page.getByRole('tab',{name:'Orals',exact:true}).click();
+ await expect(page.getByRole('heading',{name:'Oral sessions & papers.',exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'IDEA: Unwrapping Visual Black-box Models by Interaction Decomposition',exact:true})).toBeVisible();
+ await page.locator('.oral-program > summary').click();
+ await expect(page.getByRole('button',{name:'Orals 1B Interpretability & Analysis of Neural Networks',exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'LoRAcles: Self-Supervised Weight-Space Interpretability at Scale',exact:true}).first()).toBeVisible();
+ await expect(page.locator('.event-list .event-type').first()).toContainText('Oral');
+});

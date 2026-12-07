@@ -725,6 +725,304 @@
         "Interpretability"
       ],
       "reason": "Uses sparse cross-model, cross-layer features to discover and compare shared circuits in large vision models, then tests them through class transfer without gradient updates. Directly aligned with your mechanistic interpretability focus in vision."
+    },
+    {
+      "eventId": "n26-176396-564a1309bf",
+      "priority": "Must see",
+      "topics": [
+        "Multimodal",
+        "World models",
+        "Generative modeling"
+      ],
+      "reason": "Unifies understanding and generation in a shared semantic latent space, enabling interleaved visual reasoning and future-state prediction without decoding pixels between steps. A direct bridge between your multimodal and world-model interests."
+    },
+    {
+      "eventId": "n26-151424",
+      "priority": "Must see",
+      "topics": [
+        "Multimodal",
+        "World models",
+        "Generative modeling"
+      ],
+      "reason": "Unifies understanding and generation in a shared semantic latent space, enabling interleaved visual reasoning and future-state prediction without decoding pixels between steps. A direct bridge between your multimodal and world-model interests."
+    },
+    {
+      "eventId": "n26-176396-54b21c6d8c",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal"
+      ],
+      "reason": "Treats image-region coordinates as continuous actions rather than text tokens, connecting precise visual grounding with reinforcement-learned reasoning."
+    },
+    {
+      "eventId": "n26-150085",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal"
+      ],
+      "reason": "Treats image-region coordinates as continuous actions rather than text tokens, connecting precise visual grounding with reinforcement-learned reasoning."
+    },
+    {
+      "eventId": "n26-176396-c3916b52d7",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Multimodal"
+      ],
+      "reason": "Diagnoses systematic pose-reasoning biases in VLMs and adapts their output mechanism using unannotated image pairs. Relevant to the reliability of multimodal 3D spatial reasoning."
+    },
+    {
+      "eventId": "n26-151372",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Multimodal"
+      ],
+      "reason": "Diagnoses systematic pose-reasoning biases in VLMs and adapts their output mechanism using unannotated image pairs. Relevant to the reliability of multimodal 3D spatial reasoning."
+    },
+    {
+      "eventId": "n26-176396-902215f568",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "3D & 4D"
+      ],
+      "reason": "Uses symbolically verified geometry diagrams and reasoning traces to train and evaluate multimodal geometric reasoning, with exact ground truths rather than subjective visual judgments."
+    },
+    {
+      "eventId": "n26-139481",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal",
+        "3D & 4D"
+      ],
+      "reason": "Uses symbolically verified geometry diagrams and reasoning traces to train and evaluate multimodal geometric reasoning, with exact ground truths rather than subjective visual judgments."
+    },
+    {
+      "eventId": "n26-176396-63469213cb",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal"
+      ],
+      "reason": "Uses clarification requests to reveal missing visual information and train the image-to-language interface for downstream reasoning, addressing a concrete bottleneck in VLM reasoning."
+    },
+    {
+      "eventId": "n26-152087",
+      "priority": "Highly recommended",
+      "topics": [
+        "Multimodal"
+      ],
+      "reason": "Uses clarification requests to reveal missing visual information and train the image-to-language interface for downstream reasoning, addressing a concrete bottleneck in VLM reasoning."
+    },
+    {
+      "eventId": "n26-176397-09b6826de7",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Audits learned behavior directly from LoRA adapter weights, including hidden behaviors and semantic backdoor triggers. A complementary weight-space approach to mechanistic analysis; the abstract also acknowledges hallucination and salience limits."
+    },
+    {
+      "eventId": "n26-176397-081cfd78a0",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Decomposes visual concept explanations into unique, redundant and synergistic information with context, exposing dependencies missed by scalar concept scores. Directly relevant to understanding how vision models reason."
+    },
+    {
+      "eventId": "n26-151393",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Decomposes visual concept explanations into unique, redundant and synergistic information with context, exposing dependencies missed by scalar concept scores. Directly relevant to understanding how vision models reason."
+    },
+    {
+      "eventId": "n26-176397-d5455700c8",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Tests sparse autoencoders on Earth-observation embeddings against matched-sparsity and frozen-random-dictionary baselines. Especially relevant to separating effects of sparsity from genuinely learned visual features."
+    },
+    {
+      "eventId": "n26-150168",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Tests sparse autoencoders on Earth-observation embeddings against matched-sparsity and frozen-random-dictionary baselines. Especially relevant to separating effects of sparsity from genuinely learned visual features."
+    },
+    {
+      "eventId": "n26-176397-b15921c0f4",
+      "priority": "Worth exploring",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Separates function-visible and function-invisible variables in low-rank recurrent learning dynamics, showing how training can reveal differences between functionally equivalent networks. A theoretical complement to circuit comparisons."
+    },
+    {
+      "eventId": "n26-152289",
+      "priority": "Worth exploring",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Separates function-visible and function-invisible variables in low-rank recurrent learning dynamics, showing how training can reveal differences between functionally equivalent networks. A theoretical complement to circuit comparisons."
+    },
+    {
+      "eventId": "n26-176397-afe2f96c61",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "Generative modeling"
+      ],
+      "reason": "Compares intrinsic representational geometry rather than only extrinsic similarity, with applications to neural dynamics and diffusion-model statistical manifolds. Useful for evaluating whether similar representations imply similar computations."
+    },
+    {
+      "eventId": "n26-150840",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "Generative modeling"
+      ],
+      "reason": "Compares intrinsic representational geometry rather than only extrinsic similarity, with applications to neural dynamics and diffusion-model statistical manifolds. Useful for evaluating whether similar representations imply similar computations."
+    },
+    {
+      "eventId": "n26-176402-9118d29ccf",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D"
+      ],
+      "reason": "Reconstructs multiple animals from a single image with keypoint or mask prompts, directly addressing occlusion and instance ambiguity in in-the-wild 3D reconstruction."
+    },
+    {
+      "eventId": "n26-176402-125fd8a01b",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Generative modeling"
+      ],
+      "reason": "Uses a taxonomic Gaussian prior over bird shape codes to generalize 3D recovery to unseen species. A concrete generative-prior approach to long-tail geometric reconstruction."
+    },
+    {
+      "eventId": "n26-151996",
+      "priority": "Highly recommended",
+      "topics": [
+        "3D & 4D",
+        "Generative modeling"
+      ],
+      "reason": "Uses a taxonomic Gaussian prior over bird shape codes to generalize 3D recovery to unseen species. A concrete generative-prior approach to long-tail geometric reconstruction."
+    },
+    {
+      "eventId": "n26-176402-0098441e62",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Learns 3D Gaussian-splat representations from sparse calibrated animal video without manual labels, connecting reconstruction, view-invariant representation learning and behavioral analysis."
+    },
+    {
+      "eventId": "n26-176402-d29c55675c",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D"
+      ],
+      "reason": "Reuses a looped transformer block for iterative multi-view reconstruction, making refinement steps an inference-time compute control. Relevant to the computational structure of 3D reconstruction systems."
+    },
+    {
+      "eventId": "n26-176402-97eee9b8a4",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Interpretability"
+      ],
+      "reason": "Uses human similarity judgments to reshape video-model embedding geometry and social representations; language-distillation controls test whether the gains come from visual structure rather than caption transfer."
+    },
+    {
+      "eventId": "n26-176407-fdf6f39201",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Learns strong stochastic solution maps for additive-noise SDEs, extending few-step flow-map sampling to stochastic trajectories. Directly relevant to diffusion and flow-based generative modeling."
+    },
+    {
+      "eventId": "n26-149475",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Learns strong stochastic solution maps for additive-noise SDEs, extending few-step flow-map sampling to stochastic trajectories. Directly relevant to diffusion and flow-based generative modeling."
+    },
+    {
+      "eventId": "n26-176407-7239952ad5",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Reallocates diffusion-sampling noise by timestep and frequency band instead of injecting uniform white noise. A training-free connection between spectral structure and generative inference."
+    },
+    {
+      "eventId": "n26-148997",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Reallocates diffusion-sampling noise by timestep and frequency band instead of injecting uniform white noise. A training-free connection between spectral structure and generative inference."
+    },
+    {
+      "eventId": "n26-176407-b721a0556b",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling",
+        "Video"
+      ],
+      "reason": "Conditions diffusion-model post-training on varying reward preferences, allowing inference-time control of competing generation and image-editing objectives without separate checkpoints."
+    },
+    {
+      "eventId": "n26-154172",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling",
+        "Video"
+      ],
+      "reason": "Conditions diffusion-model post-training on varying reward preferences, allowing inference-time control of competing generation and image-editing objectives without separate checkpoints."
+    },
+    {
+      "eventId": "n26-176407-a67b0c4575",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Audits synthetic visual training data through energy distributions under a real-image density model, testing whether coverage predicts representation quality beyond standard image-generation metrics."
+    },
+    {
+      "eventId": "n26-153569",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Audits synthetic visual training data through energy distributions under a real-image density model, testing whether coverage predicts representation quality beyond standard image-generation metrics."
+    },
+    {
+      "eventId": "n26-176407-f79992a8ab",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling",
+        "Interpretability"
+      ],
+      "reason": "Treats text-to-image concept erasure as invariant learning over prompt space and tests adversarial recovery of erased concepts. Relevant to causal control and robustness of generative visual models."
+    },
+    {
+      "eventId": "n26-151144",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling",
+        "Interpretability"
+      ],
+      "reason": "Treats text-to-image concept erasure as invariant learning over prompt space and tests adversarial recovery of erased concepts. Relevant to causal control and robustness of generative visual models."
     }
   ],
   "events": [
@@ -1409,7 +1707,6 @@
     ],
     "2026-12-08": [
       "n26-148536",
-      "n26-150907",
       "n26-176397",
       "n26-176396"
     ],

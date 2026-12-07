@@ -45,8 +45,9 @@ export function filterEvents(events:ConferenceEvent[],filters:Filters,recommenda
  const terms=filters.query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
  return events.filter(e=>{
   const r=recommendations.get(e.id);
-  const haystack=[e.title,...e.people,e.type,e.description||'',...topicTags(e),r?.reason||''].join(' ').toLocaleLowerCase();
-  return terms.every(t=>haystack.includes(t))&&(!filters.topic||topicTags(e).includes(filters.topic))&&(!filters.type||e.type===filters.type)&&(!filters.priority||r?.priority===filters.priority);
+  const tags=[...new Set([...topicTags(e),...(r?.topics||[])])];
+  const haystack=[e.title,...e.people,e.type,e.description||'',...tags,r?.reason||''].join(' ').toLocaleLowerCase();
+  return terms.every(t=>haystack.includes(t))&&(!filters.topic||tags.includes(filters.topic))&&(!filters.type||e.type===filters.type)&&(!filters.priority||r?.priority===filters.priority);
  });
 }
 export function parseRoute(hash:string) {
