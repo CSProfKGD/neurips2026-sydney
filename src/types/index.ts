@@ -15,7 +15,7 @@ export interface Briefing { title:string; text:string; note?:string }
 export interface Dataset {
   schemaVersion:1; updatedAt:string; processedAt:string; timezone:string; location:string; sourceUrl:string;
   events:ConferenceEvent[];
-  coverage:{paperIndexMatched?:number;authorRecords?:number;abstractRecords?:number;calendarEvents:number;detailPagesChecked:number;detailPagesAttempted:number;refreshErrors:{eventId:string;message:string}[];limitations:string[]};
+  coverage:{relevanceAudit?:{paperRecordsScreened:number;uniqueAbstractsReviewed:number;editorialRecommendations:number};paperIndexMatched?:number;authorRecords?:number;abstractRecords?:number;calendarEvents:number;detailPagesChecked:number;detailPagesAttempted:number;refreshErrors:{eventId:string;message:string}[];limitations:string[]};
 }
 export interface Editorial { recommendations:Recommendation[]; speakers:Speaker[]; briefings:Record<string,Briefing>; topPicks?:Record<string,string[]> }
 export interface Preferences { version:1; bookmarks:string[]; theme:'light'|'dark'; topic:string; type:string; priority:string; lastDay:string }

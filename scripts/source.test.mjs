@@ -29,7 +29,7 @@ describe('official paper-index enrichment',()=>{
   const row={id:1,name:'Paper',authors:[{fullname:'Jane Smith'}],session:'Sydney Poster Session 1',poster_position:'#S1',starttime:'1900-01-01'};
   const index={count:1000,next:null,results:[row,...Array.from({length:999},(_,i)=>({id:i+2,name:'Other '+i}))]};
   const abstracts=Object.fromEntries(Array.from({length:1000},(_,i)=>[String(i+1),'Abstract']));
-  const event={id:'stable-id',title:'Paper',officialUrl:'https://neurips.cc/virtual/2026/poster/1',type:'Poster',people:[],description:null,poster:null,sources:[],date:'2026-12-08',start:1020,end:1200};
+  const event={id:'stable-id',title:'Paper',officialUrl:'https://neurips.cc/virtual/2026/poster/1',type:'Poster',people:[],description:'Outdated abstract',poster:null,sources:[],date:'2026-12-08',start:1020,end:1200};
   enrichFromPaperIndex([event],index,abstracts,[{url:'https://neurips.cc/index',retrievedAt:'2026-12-03T12:00:00Z'}]);
   expect(event).toMatchObject({id:'stable-id',date:'2026-12-08',start:1020,end:1200,people:['Jane Smith'],description:'Abstract',poster:'S1'});
   row.session='Paris Poster Session 1';

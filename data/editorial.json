@@ -1023,6 +1023,445 @@
         "Interpretability"
       ],
       "reason": "Treats text-to-image concept erasure as invariant learning over prompt space and tests adversarial recovery of erased concepts. Relevant to causal control and robustness of generative visual models."
+    },
+    {
+      "eventId": "n26-154497",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Exposes interaction effects in activation-patching causal estimates, showing when greedy component rankings miss mechanisms. A methodological check on the causal claims used in circuit discovery."
+    },
+    {
+      "eventId": "n26-139148",
+      "priority": "Worth exploring",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Tests whether activation-steering repairs preserve nearby benign behaviors, revealing collateral damage that global capability scores can hide. A complementary evaluation tool for intervention-based interpretability."
+    },
+    {
+      "eventId": "n26-151172",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Links patch-level and image-level sparse features through a learned compositional graph, supporting multiscale visual explanations and localized concept edits."
+    },
+    {
+      "eventId": "n26-151180",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Diffs sparse features before and after multimodal adaptation, then tests causal removal and steering on spatial understanding, OCR and safety. Directly aligned with mechanistic analysis of vision-language models."
+    },
+    {
+      "eventId": "n26-155046",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Models the change in MLP computation caused by reasoning fine-tuning with sparse transcoder adapters. A direct methodological companion to comparing circuits across models."
+    },
+    {
+      "eventId": "n26-148883",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Uses activation interventions across multiple VLA architectures to distinguish scene grounding from replayed motor trajectories, explaining brittle robotic behavior mechanistically."
+    },
+    {
+      "eventId": "n26-151556",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Video"
+      ],
+      "reason": "Tracks temporally grounded concept activations rather than a global video bottleneck, connecting interpretable concepts to action recognition over time."
+    },
+    {
+      "eventId": "n26-155185",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Relates layerwise SAE reconstruction scaling to activation-manifold dimension and curvature, testing geometric limits on sparse linear explanations."
+    },
+    {
+      "eventId": "n26-151226",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Builds semantic concept hierarchies into sparse autoencoder architecture, providing a complementary dictionary-learning design for hierarchical interpretation."
+    },
+    {
+      "eventId": "n26-151133",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Learns higher-level visual concepts by applying a second SAE to first-level decoder directions and tests group-level interventions in multimodal LLMs."
+    },
+    {
+      "eventId": "n26-149760",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Diagnoses visually ungrounded reasoning after RL and regularizes selected sparse features while preserving visual evidence. Connects mechanistic interventions to VLM reasoning reliability."
+    },
+    {
+      "eventId": "n26-155537",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Tests whether re-encoding SAE reconstructions preserves their sparse features, exposing unstable supports and norm failures beyond ordinary reconstruction scores."
+    },
+    {
+      "eventId": "n26-153497",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Shows why hierarchy objectives that reduce absorption in SAEs need not transfer to transcoders across activation spaces, using controlled source/target geometry comparisons."
+    },
+    {
+      "eventId": "n26-150433",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Multimodal"
+      ],
+      "reason": "Uses information-flow analysis and attention-head interventions to explain how instructions arbitrate competing visual and language evidence."
+    },
+    {
+      "eventId": "n26-149156",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability",
+        "Video"
+      ],
+      "reason": "Provides controlled instruction-following vision agents and attention analyses across many checkpoints, testing how nearly identical training leads to different out-of-distribution behavior."
+    },
+    {
+      "eventId": "n26-152493",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Evaluates visual SAE hierarchies against explicit semantic requirements and diagnoses hard and soft feature absorption. Directly relevant to validating meaningful visual concepts."
+    },
+    {
+      "eventId": "n26-139059",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Compares trained SAEs with synthetic ground truth and random-direction or random-activation baselines, testing whether familiar metrics certify meaningful features."
+    },
+    {
+      "eventId": "n26-157018",
+      "priority": "Highly recommended",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Reproduces hierarchical CLIP sparse autoencoders and extends evaluation of feature absorption and concept hierarchy, giving a concrete reliability check on visual SAE methods."
+    },
+    {
+      "eventId": "n26-152131",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Expresses actions as partially revealed visual trajectories, using one video model for forward prediction and inverse robot behavior. Directly connects controllable generation, imagined rollout evaluation and planning."
+    },
+    {
+      "eventId": "n26-150345",
+      "priority": "Worth exploring",
+      "topics": [
+        "World models",
+        "Beyond your lens"
+      ],
+      "reason": "Compares text-generative and latent-predictive models of social interaction against oracle dynamics, isolating information loss from narrating futures. A non-visual complement to representation-predictive world models."
+    },
+    {
+      "eventId": "n26-149590",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Video"
+      ],
+      "reason": "Extracts scene-invariant latent actions from V-JEPA2 frame-pair features through contrastive adaptation, rather than learning action codes from reconstruction alone."
+    },
+    {
+      "eventId": "n26-139014",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Generative modeling"
+      ],
+      "reason": "Compares reconstruction and semantic latent spaces under a fixed robotic video-diffusion protocol, showing why pixel fidelity alone is not a sufficient policy-selection criterion."
+    },
+    {
+      "eventId": "n26-155772",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models"
+      ],
+      "reason": "Adds next-latent prediction to transformer training to encourage compact belief states and consistent transitions without changing the architecture. Relevant to representational foundations of predictive world models."
+    },
+    {
+      "eventId": "n26-148289",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "Multimodal"
+      ],
+      "reason": "Trains a world model for the policy improvements its imagined rollouts induce, explicitly separating useful control signals from low pixel prediction error."
+    },
+    {
+      "eventId": "n26-149561",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Interpretability"
+      ],
+      "reason": "Develops spectral identifiability and latent-bottleneck results for linear world models. A theoretical complement to empirical representation analysis, with explicit assumptions rather than claims of general nonlinear identifiability."
+    },
+    {
+      "eventId": "n26-153356",
+      "priority": "Must see",
+      "topics": [
+        "World models",
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Post-trains video world models with bidirectional optical-flow/3D-geometry checks and hierarchical temporal rewards, directly targeting spatial drift and inconsistent geometry."
+    },
+    {
+      "eventId": "n26-152375",
+      "priority": "Highly recommended",
+      "topics": [
+        "World models",
+        "Generative modeling"
+      ],
+      "reason": "Defines explicit scene operations and preservation probes for persistent interactive generation, studying the gap between describing a target scene and executing a requested change."
+    },
+    {
+      "eventId": "n26-155736",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Reconstructs long-range dense 3D trajectories using query-based motion decoding that avoids repeatedly projecting and matching tracks between chunks."
+    },
+    {
+      "eventId": "n26-155634",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Repurposes pretrained video-diffusion motion priors for reference-anchored dense 3D tracking, linking generative video models to geometric perception."
+    },
+    {
+      "eventId": "n26-154530",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Uses reconstructed 4D geometry as a hybrid RGB-D control scaffold for video diffusion, coupling novel-view generation with metric camera adherence and downstream geometric consistency."
+    },
+    {
+      "eventId": "n26-154774",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Video"
+      ],
+      "reason": "Uses semantic motion phase instead of timestamps to align unsynchronized multi-camera videos for dynamic Gaussian reconstruction."
+    },
+    {
+      "eventId": "n26-152274",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Generative modeling"
+      ],
+      "reason": "Preserves cross-modal part-graph structure in a Schrodinger-bridge generator, allowing targeted 3D part replacement while keeping other components fixed."
+    },
+    {
+      "eventId": "n26-152188",
+      "priority": "Must see",
+      "topics": [
+        "3D & 4D",
+        "Generative modeling"
+      ],
+      "reason": "Performs Riemannian flow matching in the constrained latent space of pretrained geometric models, preserving the geometry expected by their frozen decoders."
+    },
+    {
+      "eventId": "n26-154363",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Adds predictive self-supervised feature alignment to video distribution-matching distillation, targeting spatial detail and temporal coherence in few-step generators."
+    },
+    {
+      "eventId": "n26-149588",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "World models",
+        "Generative modeling"
+      ],
+      "reason": "Separates spatial memory from generation with a camera-aware gate, testing consistency on revisits while preserving exploration of unseen regions."
+    },
+    {
+      "eventId": "n26-148431",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Replaces repeated noise-to-frame synthesis with a Brownian bridge from the previous frame, using local transport for autoregressive video generation."
+    },
+    {
+      "eventId": "n26-155135",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Allocates long-range video rollout to coarse-to-fine latent levels, prioritizing persistent geometry and object identity over uniformly expensive fine-detail context."
+    },
+    {
+      "eventId": "n26-148486",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Plans and renders actions separately to build long video memory from short-video training data, offering a different decomposition of long-horizon consistency."
+    },
+    {
+      "eventId": "n26-151287",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Multimodal"
+      ],
+      "reason": "Aligns streaming reasoning and memory updates with compressed-video groups of pictures rather than rigid frame windows, preserving coherent temporal evidence."
+    },
+    {
+      "eventId": "n26-151828",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Multimodal"
+      ],
+      "reason": "Separates sparse semantic image anchors from dense compressed-domain motion streams to preserve motion evidence with fewer VLM context tokens."
+    },
+    {
+      "eventId": "n26-155184",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability",
+        "Video"
+      ],
+      "reason": "Discovers concepts from optical-flow trajectories and separates motion sources from objects and scenes, testing explanations with perturbations and concept removal."
+    },
+    {
+      "eventId": "n26-154288",
+      "priority": "Highly recommended",
+      "topics": [
+        "Video",
+        "Multimodal",
+        "Interpretability"
+      ],
+      "reason": "Diagnoses language and salient-frame shortcuts in long-video QA and uses counterfactual views with hidden-state intervention to correct biased evidence use."
+    },
+    {
+      "eventId": "n26-148214",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling",
+        "Interpretability"
+      ],
+      "reason": "Extracts an image-space generative field from pretrained discriminative-model loss geometry, connecting visual representations, synthesis, editing and explanation without retraining."
+    },
+    {
+      "eventId": "n26-154141",
+      "priority": "Must see",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Uses patchwise PCA and controlled representation analysis to diagnose a bandwidth bottleneck in pixel-space velocity prediction, motivating a raw-input bypass architecture."
+    },
+    {
+      "eventId": "n26-155589",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Extends flow matching to variable-cardinality states through learned branching and deletion, with discrete, continuous and manifold base processes. A general methodological direction beyond fixed-size visual generation."
+    },
+    {
+      "eventId": "n26-154392",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Explains when high-dimensional data geometry makes explicit time conditioning redundant, separating coupling variance from the cost of time blindness."
+    },
+    {
+      "eventId": "n26-153969",
+      "priority": "Highly recommended",
+      "topics": [
+        "Generative modeling"
+      ],
+      "reason": "Analyzes covariance-conditioned training bottlenecks and transforms targets before flow matching, testing improvements beyond extra parameter count."
+    },
+    {
+      "eventId": "n26-151705",
+      "priority": "Worth exploring",
+      "topics": [
+        "Generative modeling",
+        "3D & 4D"
+      ],
+      "reason": "Derives direction-specific flow regularity near low-dimensional manifolds, distinguishing contractive normal dynamics from tangent behavior. A theoretical complement to geometry-aware generative modeling."
+    },
+    {
+      "eventId": "n26-149913",
+      "priority": "Must see",
+      "topics": [
+        "Video",
+        "Generative modeling"
+      ],
+      "reason": "Removes explicit noise-level conditioning to decouple video-denoising training from feedback-adaptive sampling, testing closed-loop autoregressive inference."
+    },
+    {
+      "eventId": "n26-150182",
+      "priority": "Must see",
+      "topics": [
+        "Multimodal",
+        "Video"
+      ],
+      "reason": "Jointly adapts visual-token context and reasoning-rollout compute per query, rather than optimizing only one axis of VLM test-time scaling. Directly relevant to efficient image and video reasoning."
     }
   ],
   "events": [

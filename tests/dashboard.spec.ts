@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {test,expect} from '@playwright/test';
 test.beforeEach(async({page})=>{await page.clock.setFixedTime(new Date('2026-12-03T15:00:00Z'));await page.goto('./#/day/2026-12-08');await expect(page.getByRole('heading',{name:'Worth making time for.'})).toBeVisible();});
 test('daily sections, invited talks and Sydney-only navigation',async({page})=>{
@@ -113,7 +114,10 @@ test('daily search finds uncurated papers and authors across Sydney days',async(
 });
 
 test('saved uncurated search papers appear in both daily itineraries after reload',async({page})=>{
- const title='Complex Schrödinger Bridges';
+ const editorial=JSON.parse(readFileSync(new URL('../data/editorial.json',import.meta.url),'utf8'));
+ const curated=new Set(editorial.recommendations.map((r:{eventId:string})=>r.eventId));
+ const events=JSON.parse(readFileSync(new URL('../data/conference.json',import.meta.url),'utf8')).events;
+ const title=events.find((e:{id:string;type:string;date:string})=>e.type==='Poster'&&e.date==='2026-12-08'&&!curated.has(e.id)).title;
  const search=page.getByRole('textbox',{name:'Search events'});
  await search.fill(title);
  await page.getByRole('button',{name:`Save ${title}`,exact:true}).click();
@@ -162,4 +166,14 @@ test('Orals has a dedicated tab with sessions and individual papers',async({page
  await expect(page.getByRole('button',{name:'Orals 1B Interpretability & Analysis of Neural Networks',exact:true})).toBeVisible();
  await expect(page.getByRole('button',{name:'LoRAcles: Self-Supervised Weight-Space Interpretability at Scale',exact:true}).first()).toBeVisible();
  await expect(page.locator('.event-list .event-type').first()).toContainText('Oral');
+});
+
+test('poster discovery opens all matching papers for the selected day',async({page})=>{
+ await page.getByRole('tab',{name:'Posters',exact:true}).click();
+ await page.getByRole('button',{name:'All matching papers',exact:true}).click();
+ await expect(page).toHaveURL(/#\/program$/);
+ await expect(page.getByRole('combobox',{name:'Filter by day'})).toHaveValue('2026-12-08');
+ await page.getByRole('button',{name:'Filters',exact:true}).click();
+ await expect(page.getByLabel('Presentation type',{exact:true})).toHaveValue('Poster');
+ await expect(page.getByLabel('Priority',{exact:true})).toHaveValue('');
 });

@@ -1,0 +1,2021 @@
+{
+  "retrievedAt": "2026-12-07T19:09:34.109Z",
+  "added": [],
+  "removed": [
+    {
+      "id": "n26-180192",
+      "title": "Continual Learning in Non-Stationary Environments"
+    }
+  ],
+  "changed": [
+    {
+      "id": "n26-180190",
+      "title": "*CANCELLED - Any GPU, Any Cloud: Training on a Planetary Fleet",
+      "fields": {
+        "title": {
+          "previous": "Any GPU, Any Cloud: Training on a Planetary Fleet",
+          "current": "*CANCELLED - Any GPU, Any Cloud: Training on a Planetary Fleet"
+        }
+      }
+    },
+    {
+      "id": "n26-180222",
+      "title": "Smart Compute Allocation & Scalable System Design",
+      "fields": {
+        "title": {
+          "previous": "Compute Efficiency & Scalable System Design (Smart Compute Allocation: High-Throughput, Low-Latency AI Across the Model Lifecycle)",
+          "current": "Smart Compute Allocation & Scalable System Design"
+        }
+      }
+    },
+    {
+      "id": "n26-180217",
+      "title": "*CANCELLED - Owning the Harness: Durable, Open Infrastructure for Long-Running Agents",
+      "fields": {
+        "title": {
+          "previous": "Owning the Harness: Durable, Open Infrastructure for Long-Running Agents",
+          "current": "*CANCELLED - Owning the Harness: Durable, Open Infrastructure for Long-Running Agents"
+        }
+      }
+    },
+    {
+      "id": "n26-177560-94fbff707e",
+      "title": "Table as Prompt: An Interactive Guide to Tabular Foundation Models",
+      "fields": {
+        "start": {
+          "previous": 660,
+          "current": 900
+        }
+      }
+    },
+    {
+      "id": "n26-137770",
+      "title": "LatinX in AI",
+      "fields": {
+        "start": {
+          "previous": 480,
+          "current": 570
+        }
+      }
+    },
+    {
+      "id": "n26-137771",
+      "title": "Muslims in ML",
+      "fields": {
+        "start": {
+          "previous": 480,
+          "current": 600
+        },
+        "end": {
+          "previous": 1020,
+          "current": 1005
+        }
+      }
+    },
+    {
+      "id": "n26-137742",
+      "title": "Causal Representation Learning (CRL)",
+      "fields": {
+        "title": {
+          "previous": "Causal Representation Learning",
+          "current": "Causal Representation Learning (CRL)"
+        }
+      }
+    },
+    {
+      "id": "n26-137772",
+      "title": "WiML",
+      "fields": {
+        "start": {
+          "previous": 480,
+          "current": 525
+        },
+        "end": {
+          "previous": 1020,
+          "current": 1000
+        }
+      }
+    },
+    {
+      "id": "n26-153940",
+      "title": "Test-time Multi-agent Coordination by Decomposed Value Gradient Flow",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2805",
+          "current": "S1202"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-154319",
+      "title": "ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2005",
+          "current": "S1707"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-155658",
+      "title": "Local Guidance, Global Impact: Gaussian-Reshaped Trust Region Unlocks Behavior Transitions",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2702",
+          "current": "S1917"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-148877",
+      "title": "Reformulate LLM Reinforcement Learning for Efficient Training under Black-box Discrepancy",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3206",
+          "current": "S2203"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-152426",
+      "title": "Addressable Memory for Video World Models",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3416",
+          "current": "S2305"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-151194",
+      "title": "Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S1810",
+          "current": "S2320"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-155852",
+      "title": "XDecomposer: Learning Prior-Free Set Decomposition for Multiphase X-ray Diffraction",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2009",
+          "current": "S3015"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-154452",
+      "title": "DiversePlace: Diversity-Seeking Curriculum Reinforcement Learning for Macro Placement",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3120",
+          "current": "S306"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-148666",
+      "title": "Unified Resource-Grounded Coordination Protocol for Orchestrator-Free Heterogeneous Multi-Agent Systems",
+      "fields": {
+        "poster": {
+          "previous": "S4218",
+          "current": "S3516"
+        }
+      }
+    },
+    {
+      "id": "n26-153410",
+      "title": "Why Latent Actions Fail, and How to Prevent It",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S1014",
+          "current": "S3610"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-148214",
+      "title": "Discriminative Score Function: Turning Pretrained Models into Functional Generative Priors",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S4717",
+          "current": "S4218"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-154807",
+      "title": "Interleaved Head Attention",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S4519",
+          "current": "S4702"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-150679",
+      "title": "Mixture-of-Top-$k$ Attention: Efficient Attention via Scalable Fast Weights",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3604",
+          "current": "S4820"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-153835",
+      "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3709",
+          "current": "S600"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-153924",
+      "title": "Binding Mode Matters: Hotspot-Aware Drug Discovery via Explorative Preferences",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S1706",
+          "current": "S911"
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137645"
+        }
+      }
+    },
+    {
+      "id": "n26-152571",
+      "title": "Entropy Polarity in Reinforcement Fine-Tuning: Direction, Asymmetry, and Control",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S4805",
+          "current": "S1102"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-152017",
+      "title": "Defense-as-Skill: Evolving Runtime Guard Skill for Skill-Augmented Agents",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S1813",
+          "current": "S1209"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-153463",
+      "title": "AgentVista: Evaluating Multimodal Agent in Ultra-Challenging Realistic Visual Scenarios",
+      "fields": {
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S306",
+          "current": "S1307"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-154140",
+      "title": "Discovering What You Can Control: Interventional Boundary Discovery for Reinforcement Learning",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S2706",
+          "current": "S1314"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-153093",
+      "title": "VidHalluDoctor: Learning Video Differences to Mitigate Hallucinations in Vision-Language Models",
+      "fields": {
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S3516",
+          "current": "S1611"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-139758",
+      "title": "MCPHallu: Benchmarking Reasoning, Execution, and Memory Hallucinations in MCP Agents",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S412",
+          "current": "S1613"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-139638",
+      "title": "AtariBench: Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S3811",
+          "current": "S1617"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-150822",
+      "title": "Learning with Enumeration: Neural-Guided SAT Framework for Cryptographic Key Recovery",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S4308",
+          "current": "S2005"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-154505",
+      "title": "Parallel Rollout Approximation for Pixel-Space Autoregressive Image Generation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S1501",
+          "current": "S2312"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-152071",
+      "title": "AdaPO: Towards Principled Efficient Rollout Allocation in Test-Time Training",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S213",
+          "current": "S2514"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-138873",
+      "title": "DeepSafe-SciHazard: A Benchmark for Measuring Scientific Safety Risks with Decomposed Harm Scoring",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-08"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S706",
+          "current": "S3102"
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-150620",
+      "title": "MARS: Enabling Autoregressive Models Multi-Token Generation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S3820",
+          "current": "S3120"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-139713",
+      "title": "SituRecBench: Evaluating Frontier Models as Situated Recommendation Assistants in 3D Environments",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S3201",
+          "current": "S3301"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-154187",
+      "title": "Dynamic Query as Budgeting for Tiny Object Detection",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S3405",
+          "current": "S3416"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-155542",
+      "title": "OHATP: Graph Anomaly Detection with Orthogonal-Hyperspherical Augmentation and Topology Perception",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S3815",
+          "current": "S3707"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-155231",
+      "title": "MaskSense: Confronting the Visual Exploration Trap in Masked Image Generation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S2710",
+          "current": "S3709"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-152308",
+      "title": "An Axiomatic Analysis of DPO and NLHF as Reference-Dependent Probabilistic Voting Rules",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-08"
+        },
+        "poster": {
+          "previous": "S515",
+          "current": "S708"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137646"
+        }
+      }
+    },
+    {
+      "id": "n26-154043",
+      "title": "ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3508",
+          "current": "S1220"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137647"
+        }
+      }
+    },
+    {
+      "id": "n26-151769",
+      "title": "SOAP-Bubbles ◦❍ Structured Weight Uncertainty for Neural Networks",
+      "fields": {
+        "poster": {
+          "previous": null,
+          "current": "S1618"
+        }
+      }
+    },
+    {
+      "id": "n26-139145",
+      "title": "MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "poster": {
+          "previous": "S1917",
+          "current": "S1706"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137647"
+        }
+      }
+    },
+    {
+      "id": "n26-152749",
+      "title": "The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S306",
+          "current": "S2704"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137647"
+        }
+      }
+    },
+    {
+      "id": "n26-139364",
+      "title": "DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S311",
+          "current": "S411"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137647"
+        }
+      }
+    },
+    {
+      "id": "n26-150906",
+      "title": "Ripple in Still Water: Zero-Shot Clustering in Federated Learning with Wavelet Scattering Transform",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S1611",
+          "current": "S706"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137647"
+        }
+      }
+    },
+    {
+      "id": "n26-151959",
+      "title": "PRISM: Rethinking Atmospheric Scattering Reconstruction as a Unified Understanding and Restoration Model for Real-world Dehazing",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S3610",
+          "current": "S1501"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-139365",
+      "title": "ClawBenchPro: Benchmarking How Well Agent Harnesses Work",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S3015",
+          "current": "S1800"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-151282",
+      "title": "Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "poster": {
+          "previous": "S4425",
+          "current": "S1902"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-155423",
+      "title": "On JEPA Isotropy",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "poster": {
+          "previous": "S1102",
+          "current": "S2316"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-153984",
+      "title": "Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "poster": {
+          "previous": "S708",
+          "current": "S2603"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-151170",
+      "title": "Flux: Online, Fine-Grained Data Scheduling for Training Machine Learning Interatomic Potentials",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S1707",
+          "current": "S2706"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-154776",
+      "title": "When Credit Turns Against Tools: Transition-Aware Credit Assignment in Agentic Reinforcement Learning",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S4909",
+          "current": "S2715"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-155942",
+      "title": "VoluCore: Spanning Teacher Representations with Volumetric Coresets for Data-Efficient LLM Distillation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "poster": {
+          "previous": "S4004",
+          "current": "S2720"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-150058",
+      "title": "Disentangling Dual Image References in Frequency Aware Diffusion Models for Personalized Generation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S3118",
+          "current": "S2918"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-152112",
+      "title": "Verigrad: Verification-Driven Multi-Agent GPU Kernel Generation for High-Order MLIP Derivatives",
+      "fields": {
+        "date": {
+          "previous": "2026-12-10",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S1607",
+          "current": "S2920"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-148569",
+      "title": "Discovering Phase Space Structure in Learned Hamiltonian Systems",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-09"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S2305",
+          "current": "S3000"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-154867",
+      "title": "PaperScorer: How Predictable Is Paper Acceptance?",
+      "fields": {
+        "poster": {
+          "previous": "S4514",
+          "current": "S3019"
+        }
+      }
+    },
+    {
+      "id": "n26-139338",
+      "title": "FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries",
+      "fields": {
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S411",
+          "current": "S307"
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137648"
+        }
+      }
+    },
+    {
+      "id": "n26-137663-6948932099",
+      "title": "Invited Talk: \"Data and baselines for AI design\"",
+      "fields": {
+        "title": {
+          "previous": "Invited Talk (Title TBD)",
+          "current": "Invited Talk: \"Data and baselines for AI design\""
+        }
+      }
+    },
+    {
+      "id": "n26-154114",
+      "title": "HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S1209",
+          "current": "S1014"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-155107",
+      "title": "VGB for Masked Diffusion Model: Efficient Test-time Scaling for Reward Satisfaction and Sample Editing",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S4216",
+          "current": "S1607"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-139101",
+      "title": "Ground False: Dissecting and Repairing Errors in Formal Mathematics Benchmarks",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S2704",
+          "current": "S2001"
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-138970",
+      "title": "NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S1800",
+          "current": "S3118"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-139055",
+      "title": "IndustryCode: A Benchmark for Industry Code Generation",
+      "fields": {
+        "poster": {
+          "previous": null,
+          "current": "S409"
+        }
+      }
+    },
+    {
+      "id": "n26-139669",
+      "title": "K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S307",
+          "current": "S412"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-155048",
+      "title": "Sparse Delta Memory: Scaling the State of Linear RNNs through Sparsity",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S4112",
+          "current": "S4308"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-151744",
+      "title": "Correctness vs Efficiency: Behavior Control with Weight-Space Extrapolation in Code RL",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2713",
+          "current": "S4519"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-152623",
+      "title": "Displacement Geometry Captures Platonic Shared Reality Across Models and Modalities",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S1220",
+          "current": "S4717"
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-139785",
+      "title": "EmoPhone: A Multi-Wave Dataset for In-the-Wild Mobile and Wearable Affect Sensing",
+      "fields": {
+        "poster": {
+          "previous": null,
+          "current": "S4721"
+        }
+      }
+    },
+    {
+      "id": "n26-153087",
+      "title": "ManiFusion: Unlocking High-Throughput Generation via Superposition in Manifold Space",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3107",
+          "current": "S4805"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-149224",
+      "title": "Knowing When to Ask: Segment-Level Credit Assignment for LLM Tool Use",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2705",
+          "current": "S4909"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-148820",
+      "title": "In-Context Learning Can Help Vision Language Models Overcome Training Prior",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3815",
+          "current": "S4911"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-148724",
+      "title": "On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3207",
+          "current": "S4912"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-148427",
+      "title": "FiTS: Interpretable Spiking Neurons via Frequency Selectivity and Temporal Shaping",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3617",
+          "current": "S4913"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150923",
+      "title": "When evolution cheats: Frozen-weights Baselines reveal static-solvers interference in evolved plastic spiking neural networks",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S1202",
+          "current": "S4914"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-154901",
+      "title": "MemReward: Graph-Based Experience Memory for LLM Reward Prediction with Limited Labels",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S4702",
+          "current": "S4915"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-139307",
+      "title": "HumanScore: Benchmarking Human Motions in Generated Videos",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3300",
+          "current": "S4916"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150745",
+      "title": "Formalizing Mathematics at Scale",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S3102",
+          "current": "S4917"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150981",
+      "title": "Behavior Pack Optimization for Video MLLM Post-Training",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2702",
+          "current": "S4918"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-152270",
+      "title": "RECAP: Looking Once Is Not Enough for Vision-Language Reasoning",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2602",
+          "current": "S4919"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150445",
+      "title": "HarmonICA: Quasi-Time-Invariant ICA for Motor Unit Decomposition during Dynamic Contractions",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2312",
+          "current": "S4920"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-139002",
+      "title": "Code Review Bench: An Automated Benchmark for Evaluating the Software Factory",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S317",
+          "current": "S4921"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150891",
+      "title": "PRIM: Meta-Learned Bayesian Root Cause Analysis",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S1015",
+          "current": "S4922"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-154328",
+      "title": "MHWA: Multi-timescale Hierarchical World-Action Model",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2603",
+          "current": "S4924"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-150829",
+      "title": "Diffusion Subgoal Planning for Long-Horizon Offline Goal-Conditioned Reinforcement Learning",
+      "fields": {
+        "start": {
+          "previous": 1020,
+          "current": 600
+        },
+        "end": {
+          "previous": 1200,
+          "current": 780
+        },
+        "poster": {
+          "previous": "S2414",
+          "current": "S4925"
+        },
+        "parentId": {
+          "previous": "n26-137650",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-151916",
+      "title": "Cost-Aware Best-LLM Identification using Dueling Feedback",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S911",
+          "current": "S4926"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137649"
+        }
+      }
+    },
+    {
+      "id": "n26-152634",
+      "title": "Learning Generalizable Hand-Object Tracking Control without Human Demonstrations",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S2316",
+          "current": "S1015"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-152120",
+      "title": "SimVLA: Attributing Gains in VLA Models Through Controlled Ablation",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S2514",
+          "current": "S1810"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-155724",
+      "title": "Symplectic Normal Coordinates Flow for Generative Modeling of Hamiltonian Systems",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S2203",
+          "current": "S1813"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-152310",
+      "title": "Learning in Causal Markov Games",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S4820",
+          "current": "S1815"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-154243",
+      "title": "Anytime-Valid Conformal Risk Control",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "parentId": {
+          "previous": "n26-137647",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-148850",
+      "title": "SkillGen: Verified Inference-Time Agent Skill Synthesis",
+      "fields": {
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S2001",
+          "current": "S2404"
+        },
+        "parentId": {
+          "previous": "n26-137649",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-153952",
+      "title": "Cite What You Explore: Budget-Aware LLM Reasoning over Medical KGs with Verifiable Evidence",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S1902",
+          "current": "S306"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-149042",
+      "title": "LogSig-SSM: Time-Series Modelling with Multi-Scale Log-Signature Compression for State-Space Models",
+      "fields": {
+        "date": {
+          "previous": "2026-12-09",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S2613",
+          "current": "S311"
+        },
+        "parentId": {
+          "previous": "n26-137648",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-153110",
+      "title": "CofactVLA: Deconfounding Vision-Language-Action Models via Counterfactual Intervention",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "start": {
+          "previous": 600,
+          "current": 1020
+        },
+        "end": {
+          "previous": 780,
+          "current": 1200
+        },
+        "poster": {
+          "previous": "S2320",
+          "current": "S317"
+        },
+        "parentId": {
+          "previous": "n26-137645",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-139286",
+      "title": "QVal: Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
+      "fields": {
+        "date": {
+          "previous": "2026-12-08",
+          "current": "2026-12-10"
+        },
+        "poster": {
+          "previous": "S3202",
+          "current": "S515"
+        },
+        "parentId": {
+          "previous": "n26-137646",
+          "current": "n26-137650"
+        }
+      }
+    },
+    {
+      "id": "n26-137504",
+      "title": "Self-Evolving Diversity-Driven Search for Robust AI Systems (EvoRobust@NeurIPS 2026)",
+      "fields": {
+        "title": {
+          "previous": "Self-Evolving Diversity-Driven Search for Robust AI Systems",
+          "current": "Self-Evolving Diversity-Driven Search for Robust AI Systems (EvoRobust@NeurIPS 2026)"
+        },
+        "start": {
+          "previous": 615,
+          "current": 630
+        },
+        "end": {
+          "previous": 1020,
+          "current": null
+        }
+      }
+    }
+  ],
+  "manualDetailPagesReverified": false
+}

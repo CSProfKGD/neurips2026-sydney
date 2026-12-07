@@ -1,3 +1,4 @@
+import discoveryRules from '../../data/discovery-rules.json';
 import type { ConferenceEvent, Filters, Recommendation } from '../types';
 export const DATES=Array.from({length:7},(_,i)=>`2026-12-${String(i+6).padStart(2,'0')}`);
 export const PRIORITIES=['Must see','Highly recommended','Worth exploring'] as const;
@@ -27,19 +28,12 @@ export function conflicts(events:ConferenceEvent[],context:ConferenceEvent[]=eve
  return result;
 }
 export const incompleteTiming=(events:ConferenceEvent[])=>events.filter(e=>e.start===null||e.end===null);
+const topicMatchers=discoveryRules.map(rule=>({topic:rule.topic,pattern:new RegExp(rule.pattern,'i')}));
+// Broad discovery matches are not editorial recommendations or priority scores.
 export function topicTags(e:ConferenceEvent):string[] {
- const explicit=[...e.topics];
- const t=e.title+' '+(e.description||'');
- const tags:string[]=explicit;
- if(!explicit.length){
- if(/interpret|sparse.autoencoder|activation steer/i.test(t))tags.push('Interpretability');
- if(/\b[34]d\b|reconstruct|gaussian splat|spatial|multi.view/i.test(t))tags.push('3D & 4D');
- if(/world.model|physical.ai|dynamics.model|embodied/i.test(t))tags.push('World models');
- if(/video|motion.generat|temporal.consisten/i.test(t))tags.push('Video');
- if(/multimodal|multi.modal|vision.language|visual.reason|visual.ground/i.test(t))tags.push('Multimodal');
- }
- if(/diffusion|flow.matching|score.based|generative.model|generative.adversarial|variational.autoencoder|\bVAEs?\b|autoregressive|(?:image|video|3d|motion|audio|text).{0,18}(?:generation|synthesis)/i.test(t)&&!tags.includes('Generative modeling'))tags.push('Generative modeling');
- return tags;
+ const tags=new Set(e.topics),text=e.title+' '+(e.description||'');
+ for(const rule of topicMatchers)if(rule.pattern.test(text))tags.add(rule.topic);
+ return [...tags];
 }
 export function filterEvents(events:ConferenceEvent[],filters:Filters,recommendations:Map<string,Recommendation>) {
  const terms=filters.query.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);

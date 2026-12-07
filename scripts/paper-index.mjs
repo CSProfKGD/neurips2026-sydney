@@ -29,7 +29,7 @@ export function enrichFromPaperIndex(events,index,abstracts,sources) {
   if(/^(Paris|Atlanta) /.test(row.session||''))throw new Error(`Conflicting conference site in paper index: ${e.id}`);
   const people=(row.authors||[]).map(a=>clean(a.fullname)).filter(Boolean);
   if(people.length)e.people=people;
-  if(!e.description&&typeof abstracts[String(row.id)]==='string')e.description=clean(abstracts[String(row.id)]);
+  if(typeof abstracts[String(row.id)]==='string')e.description=clean(abstracts[String(row.id)]);
   e.paperUrl ||= secure(row.paper_url);
   e.projectUrl ||= secure(row.url);
   if(e.type==='Poster'&&row.poster_position)e.poster=clean(row.poster_position).replace(/^#/, '');

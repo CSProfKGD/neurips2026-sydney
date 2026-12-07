@@ -27,6 +27,8 @@ async function get(url) {
 }
 const calendar = await get(CALENDAR);
 const events = parseCalendar(calendar.html,calendar.retrievedAt);
+const aliases=JSON.parse(await readFile(new URL('data/id-aliases.json',root),'utf8')).aliases;
+for(const event of events)event.id=aliases[event.id]||event.id;
 const paperPage=await get(discoverPaperIndexPage(calendar.html));
 const paperUrls=discoverPaperSources(paperPage.html);
 const [paperIndex,abstractIndex]=await Promise.all([get(paperUrls.index),get(paperUrls.abstracts)]);

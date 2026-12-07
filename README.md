@@ -1,6 +1,6 @@
 # NeurIPS Sydney conference companion
 
-A personalized, static NeurIPS 2026 guide for a computer vision professor attending in Sydney, December 6–12. The daily guide covers vision, interpretability, 3D and 4D, world models, video, and multimodal research. All six Sydney main-conference invited talks are included.
+A personalized, static NeurIPS 2026 guide for a computer vision professor attending in Sydney, December 6–12. The daily guide covers vision, interpretability, 3D and 4D, world models, video, multimodal research, and generative modeling. All six Sydney main-conference invited talks are included.
 
 The app offers daily briefings and top picks, chronological alternatives, posters grouped by session and topic, workshop highlights, speaker profiles, networking events, program search across all Sydney days, filters, bookmarks, and My Schedule. All displayed times and day boundaries use `Australia/Sydney` (AEDT during this conference). The top-right light/dark toggle dissolves between themes and honours reduced-motion preferences. The generated “CSProfKGD @ NeurIPS2026” wordmark is non-interactive; its PNG and generation prompt are in `public/brand/`.
 
@@ -82,3 +82,17 @@ With no `BASE_PATH`, Vite uses relative asset paths. Conference data is emitted 
 The current dataset contains 6,519 public Sydney calendar entries plus 11 selected workshop highlights, 81 editorial recommendations, and 17 speaker profiles. It includes all six main-conference invited talks. Search covers every collected title, authors on 6,300 records, and 6,303 abstracts. Of 6,075 Sydney posters, 6,072 have official author metadata. Daily-guide searches return date-grouped results across the full Sydney program, including uncurated papers; clearing the query restores the selected day and section. Topic, type, and priority filters still apply, with an action to clear filters while keeping the query. My Schedule searches only saved events. The app displays its source-check time and expandable coverage notes. Individual event facts can change after collection.
 
 See [AGENTS.md](AGENTS.md) for implementation conventions and validation requirements, and [CONTEXT.md](CONTEXT.md) for the research profile, decisions, current status, and the deferred teaser-video requirements.
+
+## Current coverage audit
+
+The refreshed public Sydney calendar has 6,518 entries plus 11 retained editorial agenda highlights. All 6,075 poster records were screened with broad discovery rules; all 92 oral titles were screened, and 73 selected complete abstracts received a substantive review in this update. There are 167 presentation recommendations, including 97 poster papers and 20 individual oral talks. Oral and poster presentations retain separate IDs. See [coverage audit](reports/coverage-audit.md), [source and review records](data/curation-audit.json), and [schedule changes](reports/schedule-changes.json). This is not an exhaustive manual review of every abstract.
+
+The daily itinerary includes saved events alongside curated options and appears before top picks. Orals has individual highlights and a disclosure for the complete oral program. Poster discovery opens the full program for the current topic/day without requiring a curated priority. Bookmarks remain browser-local.
+
+```sh
+npm run data:refresh-index
+npm run data:audit
+npm run data:validate
+```
+
+The fast public refresh obtains the calendar and linked official author/abstract indexes, retains older selective detail-page and authenticated agenda observations, validates completeness, and replaces data atomically. It does not reverify authenticated observations. `-- --from-cache` requires an existing ignored `.cache/paper-audit/` snapshot. `data:audit` recomputes the discovery inventory from the current dataset and committed editorial review decisions; it does not perform a new human abstract review or advance its review timestamp. `data/id-aliases.json` preserves a retitled research-talk placeholder's bookmark ID. A removed past Expo entry is recorded in the schedule-change report; saved missing IDs remain retained locally.

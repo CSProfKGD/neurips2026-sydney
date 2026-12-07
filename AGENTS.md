@@ -104,6 +104,8 @@ Run the checks appropriate to the implemented changes and report actual results.
 
 Document incomplete coverage, unavailable details, untested behavior, and remaining limitations. A successful build alone does not establish factual accuracy or a usable schedule.
 
+The user also includes Generative modeling among core interests. Keep the itinerary above curated top picks; retain both session-level top picks and individually highlighted oral papers in the dedicated Orals tab. Discovery matches must remain distinct from editorial priority. `data/curation-audit.json` and `reports/coverage-audit.md` record actual review coverage and limitations; do not advance manual review timestamps when merely recomputing discovery. Preserve explicit ID aliases during every refresh.
+
 Useful commands are `npm run data:validate`, `npm test`, `npm run test:e2e`, and `npm run build`. Refresh public sources with `npm run data:refresh`; an offline reparse requires an existing ignored source cache and `-- --offline`. Editorial agenda highlights require manual source review. Public refreshes do not reverify authenticated browser observations.
 
 All six Sydney main-conference invited talks must remain included in the daily guide, including those outside the core research topics. The source and domain tests enforce complete invited-talk coverage.

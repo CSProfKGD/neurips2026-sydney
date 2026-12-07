@@ -1,0 +1,26 @@
+[
+  {
+    "topic": "Interpretability",
+    "pattern": "interpret|mechanistic|(^|[^a-z])circuits?([^a-z]|$)|transcod|sparse[ -]autoencod|superposition|activation[ -]patch|model[ -]diff|causal[ -]trac|concept[ -]bottleneck"
+  },
+  {
+    "topic": "3D & 4D",
+    "pattern": "(^|[^a-z0-9])[34][ -]?d([^a-z0-9]|$)|gaussian[ -]splat|neural[ -]radiance|novel[ -]view|point[ -]cloud|neural[ -]render|depth[ -](estimat|predict)|camera[ -]pose|structure[ -]from[ -]motion|multi[ -]view.{0,25}(geometr|reconstruct|camera)"
+  },
+  {
+    "topic": "World models",
+    "pattern": "world[ -]model|latent[ -]dynamics|video[ -]prediction|predictive[ -]world|physical[ -]reasoning|planning.{0,30}imagination|belief[ -]state"
+  },
+  {
+    "topic": "Video",
+    "pattern": "video|action[ -]recognition|motion.{0,18}(generation|understanding)|temporal[ -]consisten"
+  },
+  {
+    "topic": "Multimodal",
+    "pattern": "vision[ -]language|vision\u2013language|multimodal|multi[ -]modal|visual.{0,10}(reason|ground|question)|image[ -]text"
+  },
+  {
+    "topic": "Generative modeling",
+    "pattern": "diffusion|flow[ -]matching|generative|autoregressive|score[ -]matching|schr[o\u00f6]dinger[ -]bridge|rectified[ -]flow|normalizing[ -]flow|consistency[ -]model|variational[ -]autoencod|(^|[^a-z])GANs?([^a-z]|$)|(?:image|video|3d|motion|audio|text).{0,18}(?:generation|synthesis)"
+  }
+]
