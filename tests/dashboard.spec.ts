@@ -75,11 +75,11 @@ test('branding is non-interactive and the daily guide remembers its selected day
  await page.getByRole('link',{name:'Daily guide',exact:true}).click();
  await expect(page).toHaveURL(/#\/day\/2026-12-09$/);await expect(page.getByRole('link',{name:/Wed 9 Conference/})).toHaveAttribute('aria-current','date');
 });
-test('mobile briefing expands without pushing the first recommendation below the screen',async({page})=>{
+test('mobile briefing expands without pushing the first itinerary entry below the screen',async({page})=>{
  const toggle=page.getByRole('button',{name:'Read full briefing',exact:true});
  if(!(await toggle.isVisible()))return;
  await expect(page.locator('#briefing-copy')).toBeHidden();
- const firstCard=await page.locator('.top-picks .event-card').first().boundingBox();
+ const firstCard=await page.locator('.timeline .timeline-item').first().boundingBox();
  const viewport=page.viewportSize();
  if(viewport&&viewport.height>700)expect(firstCard!.y+120).toBeLessThan(viewport.height);
  await toggle.click();await expect(page.locator('#briefing-copy')).toBeVisible();
@@ -110,4 +110,46 @@ test('daily search finds uncurated papers and authors across Sydney days',async(
  await expect(page).toHaveURL(/#\/day\/2026-12-10$/);
  await expect(page.getByRole('link',{name:/Thu 10 Conference/})).toHaveAttribute('aria-current','date');
  await expect(page.getByRole('tab',{name:'Overview',exact:true})).toBeVisible();
+});
+
+test('saved uncurated search papers appear in both daily itineraries after reload',async({page})=>{
+ const title='Complex Schrödinger Bridges';
+ const search=page.getByRole('textbox',{name:'Search events'});
+ await search.fill(title);
+ await page.getByRole('button',{name:`Save ${title}`,exact:true}).click();
+ await page.getByRole('button',{name:'Clear search',exact:true}).click();
+ await expect(page.locator('.timeline')).toContainText(title);
+ await page.getByRole('tab',{name:'Itinerary',exact:true}).click();
+ await expect(page.locator('.event-list')).toContainText(title);
+ await page.reload();
+ await expect(page.locator('.timeline')).toContainText(title);
+ await page.getByRole('link',{name:/My Schedule/}).click();
+ await expect(page.locator('.event-list')).toContainText(title);
+ await page.getByRole('link',{name:'Daily guide',exact:true}).click();
+ await page.getByRole('tab',{name:'Itinerary',exact:true}).click();
+ await page.locator('.event-list').getByRole('button',{name:`Unsave ${title}`,exact:true}).click();
+ await expect(page.locator('.event-list')).not.toContainText(title);
+ await expect(page.locator('.event-list .event-card').first()).toBeVisible();
+});
+
+test('Cross-Model Circuit Discovery is a curated interpretability top pick',async({page})=>{
+ const paper=page.locator('.top-picks .event-card').filter({hasText:'Cross-Model Circuit Discovery'});
+ await expect(paper).toBeVisible();await expect(paper.locator('.priority')).toContainText('Must see');
+ await page.getByRole('button',{name:'Interpretability',exact:true}).first().click();
+ await expect(paper).toBeVisible();
+ await page.getByRole('tab',{name:'Posters',exact:true}).click();
+ await expect(page.locator('.poster-group').filter({hasText:'Cross-Model Circuit Discovery'})).toBeVisible();
+});
+
+test('the daily itinerary appears before curated top picks',async({page})=>{
+ const itinerary=page.getByRole('heading',{name:'Your day at a glance.',exact:true});
+ const picks=page.getByRole('heading',{name:'Worth making time for.',exact:true});
+ const a=await itinerary.boundingBox(),b=await picks.boundingBox();
+ expect(a!.y).toBeLessThan(b!.y);
+});
+
+test('generative modeling is available as a topic and intersects with search',async({page})=>{
+ await page.getByRole('button',{name:'Generative modeling',exact:true}).first().click();
+ await page.getByRole('textbox',{name:'Search events'}).fill('Disen-Forcing');
+ await expect(page.locator('.event-list .event-card').first()).toContainText('Disen-Forcing');
 });

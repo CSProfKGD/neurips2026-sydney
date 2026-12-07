@@ -1,5 +1,5 @@
 import {describe,it,expect} from 'vitest';
-import {conflicts,dateLabel,filterEvents,incompleteTiming,parseRoute,sydneyDate,timeRange} from './conference';
+import {conflicts,dateLabel,filterEvents,incompleteTiming,itineraryEvents,overviewItineraryEvents,topicTags,parseRoute,sydneyDate,timeRange} from './conference';
 import {readPreferences,savePreferences,STORAGE_KEY} from './storage';
 import type {ConferenceEvent,Recommendation} from '../types';
 const event=(id:string,start:number|null=600,end:number|null=660,extra:Partial<ConferenceEvent>={}):ConferenceEvent=>({id,title:id,date:'2026-12-08',type:'Workshop',start,end,room:null,poster:null,people:[],description:null,session:null,parentId:null,site:'Sydney',status:'confirmed',officialUrl:'https://neurips.cc/',projectUrl:null,paperUrl:null,topics:[],sources:[],detailChecked:false,timingNote:null,...extra});
@@ -26,4 +26,27 @@ describe('search and filtering',()=>{
 describe('device-local preferences',()=>{
  it('handles corrupt or blocked storage',()=>{expect(readPreferences({getItem:()=>'{broken'}).bookmarks).toEqual([]);expect(readPreferences({getItem:()=>{throw Error('blocked');}}).version).toBe(1);expect(savePreferences(readPreferences({getItem:()=>null}),{setItem:()=>{throw Error('blocked');}})).toBe(false);});
  it('retains stable bookmarks across data refreshes, including temporarily absent IDs',()=>{const value=readPreferences({getItem:key=>key===STORAGE_KEY?JSON.stringify({version:1,bookmarks:['old-id','old-id','current-id',42],theme:'dark'}):null});expect(value.bookmarks).toEqual(['old-id','current-id']);expect(value.theme).toBe('dark');});
+});
+
+describe('personal daily itinerary',()=>{
+ it('includes uncurated saved posters and orals without changing recommendation priorities',()=>{
+  const curated=event('curated',600,660),poster=event('poster',1020,1200,{type:'Poster'}),oral=event('oral',930,1020,{type:'Oral'}),other=event('other');
+  const recs=new Map<string,Recommendation>([['curated',{eventId:'curated',priority:'Must see',topics:[],reason:'Relevant'}]]);
+  expect(itineraryEvents([poster,other,curated,oral],recs,['poster','oral'])).toEqual([curated,oral,poster]);
+  expect(recs.has('poster')).toBe(false);
+  expect(itineraryEvents([poster,curated],recs,[])).toEqual([curated]);
+ });
+ it('keeps every saved event in the overview even after seven earlier suggestions',()=>{
+  const suggestions=Array.from({length:9},(_,i)=>event('s'+i,480+i*30,500+i*30));
+  const saved=event('late',1080,1200,{type:'Poster'});
+  expect(overviewItineraryEvents([...suggestions,saved],['late'])).toEqual([...suggestions.slice(0,7),saved]);
+  expect(overviewItineraryEvents([saved],[])).toEqual([]);
+ });
+});
+
+describe('generative modeling discovery',()=>{
+ it('adds the new topic without losing existing explicit tags',()=>{
+  expect(topicTags(event('g',600,660,{title:'Diffusion for video generation',topics:['Video']}))).toEqual(['Video','Generative modeling']);
+  expect(topicTags(event('i',600,660,{title:'Sparse circuit discovery',topics:['Interpretability']}))).toEqual(['Interpretability']);
+ });
 });

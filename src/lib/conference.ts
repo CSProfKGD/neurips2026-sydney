@@ -28,14 +28,17 @@ export function conflicts(events:ConferenceEvent[],context:ConferenceEvent[]=eve
 }
 export const incompleteTiming=(events:ConferenceEvent[])=>events.filter(e=>e.start===null||e.end===null);
 export function topicTags(e:ConferenceEvent):string[] {
- if(e.topics.length)return e.topics;
+ const explicit=[...e.topics];
  const t=e.title+' '+(e.description||'');
- const tags:string[]=[];
+ const tags:string[]=explicit;
+ if(!explicit.length){
  if(/interpret|sparse.autoencoder|activation steer/i.test(t))tags.push('Interpretability');
  if(/\b[34]d\b|reconstruct|gaussian splat|spatial|multi.view/i.test(t))tags.push('3D & 4D');
  if(/world.model|physical.ai|dynamics.model|embodied/i.test(t))tags.push('World models');
  if(/video|motion.generat|temporal.consisten/i.test(t))tags.push('Video');
  if(/multimodal|multi.modal|vision.language|visual.reason|visual.ground/i.test(t))tags.push('Multimodal');
+ }
+ if(/diffusion|flow.matching|score.based|generative.model|generative.adversarial|variational.autoencoder|\bVAEs?\b|autoregressive|(?:image|video|3d|motion|audio|text).{0,18}(?:generation|synthesis)/i.test(t)&&!tags.includes('Generative modeling'))tags.push('Generative modeling');
  return tags;
 }
 export function filterEvents(events:ConferenceEvent[],filters:Filters,recommendations:Map<string,Recommendation>) {
@@ -50,4 +53,15 @@ export function parseRoute(hash:string) {
  const [view,date]=hash.replace(/^#\/?/,'').split('/');
  if(view==='schedule'||view==='program'||view==='today')return {view,date:null};
  return {view:'day',date:DATES.includes(date)?date:'2026-12-08'};
+}
+
+// User selections belong in the itinerary without becoming editorial recommendations.
+export function itineraryEvents(events:ConferenceEvent[],recommendations:Map<string,Recommendation>,bookmarks:readonly string[]) {
+ const selected=new Set(bookmarks);
+ return events.filter(e=>recommendations.has(e.id)||selected.has(e.id)).sort(sortEvents);
+}
+export function overviewItineraryEvents(events:ConferenceEvent[],bookmarks:readonly string[]) {
+ const selected=new Set(bookmarks);
+ const suggestions=events.filter(e=>!selected.has(e.id)&&e.type!=='Poster'&&e.type!=='Oral').slice(0,7);
+ return [...suggestions,...events.filter(e=>selected.has(e.id))].sort(sortEvents);
 }

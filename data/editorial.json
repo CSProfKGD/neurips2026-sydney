@@ -16,7 +16,7 @@
         "Video",
         "Multimodal"
       ],
-      "reason": "Sony’s workshop connects audio-visual foundation models with creator protection, including live demos and direct discussion with speakers."
+      "reason": "Sony\u2019s workshop connects audio-visual foundation models with creator protection, including live demos and direct discussion with speakers."
     },
     {
       "eventId": "n26-180204",
@@ -274,7 +274,7 @@
         "World models",
         "3D & 4D"
       ],
-      "reason": "Models the world in a geometry foundation model’s latent space instead of RGB, with camera-aware attention and sparse-view extrapolation. A particularly direct bridge between your 3D and world-model interests."
+      "reason": "Models the world in a geometry foundation model\u2019s latent space instead of RGB, with camera-aware attention and sparse-view extrapolation. A particularly direct bridge between your 3D and world-model interests."
     },
     {
       "eventId": "n26-156118",
@@ -370,7 +370,7 @@
         "Beyond your lens",
         "World models"
       ],
-      "reason": "José Hernández-Orallo moves beyond aggregate scores toward capability profiles and task demands, a useful framework for evaluating world models and multimodal agents."
+      "reason": "Jos\u00e9 Hern\u00e1ndez-Orallo moves beyond aggregate scores toward capability profiles and task demands, a useful framework for evaluating world models and multimodal agents."
     },
     {
       "eventId": "n26-176407",
@@ -618,7 +618,7 @@
         "Video",
         "World models"
       ],
-      "reason": "Kristen Grauman’s work on egocentric perception and embodied learning makes this a strong opportunity to connect video representations with robot world models."
+      "reason": "Kristen Grauman\u2019s work on egocentric perception and embodied learning makes this a strong opportunity to connect video representations with robot world models."
     },
     {
       "eventId": "n26-robowm-zhao",
@@ -663,7 +663,7 @@
         "World models",
         "Video"
       ],
-      "reason": "A chance to compare positions on physical accuracy, sensing beyond vision and the limits of imagined rollouts across the workshop’s research community."
+      "reason": "A chance to compare positions on physical accuracy, sensing beyond vision and the limits of imagined rollouts across the workshop\u2019s research community."
     },
     {
       "eventId": "n26-vlm-grauman",
@@ -681,7 +681,7 @@
         "Multimodal",
         "World models"
       ],
-      "reason": "Manling Li’s multimodal intelligence research is relevant to grounding language and visual evidence in interactive, real-world systems."
+      "reason": "Manling Li\u2019s multimodal intelligence research is relevant to grounding language and visual evidence in interactive, real-world systems."
     },
     {
       "eventId": "n26-vlm-tan",
@@ -716,13 +716,21 @@
       "topics": [
         "Beyond your lens"
       ],
-      "reason": "Barbara E Engelhardt’s Sydney invited talk addresses the divide between two research cultures. Included for complete main-stage coverage; its collected official listing has no abstract, so a more specific research connection is not yet verified."
+      "reason": "Barbara E Engelhardt\u2019s Sydney invited talk addresses the divide between two research cultures. Included for complete main-stage coverage; its collected official listing has no abstract, so a more specific research connection is not yet verified."
+    },
+    {
+      "eventId": "n26-148536",
+      "priority": "Must see",
+      "topics": [
+        "Interpretability"
+      ],
+      "reason": "Uses sparse cross-model, cross-layer features to discover and compare shared circuits in large vision models, then tests them through class transfer without gradient updates. Directly aligned with your mechanistic interpretability focus in vision."
     }
   ],
   "events": [
     {
       "id": "n26-robowm-grauman",
-      "title": "Invited talk · Kristen Grauman",
+      "title": "Invited talk \u00b7 Kristen Grauman",
       "date": "2026-12-11",
       "type": "Workshop talk",
       "start": 510,
@@ -906,7 +914,7 @@
     },
     {
       "id": "n26-robowm-demo",
-      "title": "Robot world models · Demo & networking",
+      "title": "Robot world models \u00b7 Demo & networking",
       "date": "2026-12-11",
       "type": "Networking",
       "start": 915,
@@ -950,7 +958,7 @@
     },
     {
       "id": "n26-robowm-panel",
-      "title": "Robot Learning with World Models · Panel discussion",
+      "title": "Robot Learning with World Models \u00b7 Panel discussion",
       "date": "2026-12-11",
       "type": "Panel",
       "start": 975,
@@ -994,7 +1002,7 @@
     },
     {
       "id": "n26-vlm-grauman",
-      "title": "Workshop keynote · Kristen Grauman",
+      "title": "Workshop keynote \u00b7 Kristen Grauman",
       "date": "2026-12-11",
       "type": "Workshop talk",
       "start": 625,
@@ -1030,7 +1038,7 @@
     },
     {
       "id": "n26-vlm-li",
-      "title": "Workshop keynote · Manling Li",
+      "title": "Workshop keynote \u00b7 Manling Li",
       "date": "2026-12-11",
       "type": "Workshop talk",
       "start": 865,
@@ -1066,7 +1074,7 @@
     },
     {
       "id": "n26-vlm-tan",
-      "title": "Fireside chat · Jie Tan",
+      "title": "Fireside chat \u00b7 Jie Tan",
       "date": "2026-12-11",
       "type": "Workshop talk",
       "start": 910,
@@ -1172,7 +1180,7 @@
   "speakers": [
     {
       "name": "Kristen Grauman",
-      "role": "Computer vision · UT Austin",
+      "role": "Computer vision \u00b7 UT Austin",
       "connection": "Egocentric video, embodied perception and learning from visual experience. Two organizer agendas list Friday appearances.",
       "eventIds": [
         "n26-robowm-grauman",
@@ -1182,7 +1190,7 @@
     },
     {
       "name": "Tsung-Yi Lin",
-      "role": "Physical AI · NVIDIA Research",
+      "role": "Physical AI \u00b7 NVIDIA Research",
       "connection": "COCO, feature pyramids and focal loss connect a long computer-vision track record with current world foundation models.",
       "eventIds": [
         "n26-robowm-lin"
@@ -1191,7 +1199,7 @@
     },
     {
       "name": "Hang Zhao",
-      "role": "Robotics · Tsinghua / Galaxea AI",
+      "role": "Robotics \u00b7 Tsinghua / Galaxea AI",
       "connection": "The listed talk connects video-trained world-action models with the practical limits of real-time robot inference.",
       "eventIds": [
         "n26-robowm-zhao"
@@ -1200,7 +1208,7 @@
     },
     {
       "name": "Paul Liang",
-      "role": "Multisensory intelligence · MIT",
+      "role": "Multisensory intelligence \u00b7 MIT",
       "connection": "Touch and smell broaden the multimodal representation questions beyond image and language inputs.",
       "eventIds": [
         "n26-robowm-liang"
@@ -1209,7 +1217,7 @@
     },
     {
       "name": "Manling Li",
-      "role": "Multimodal intelligence · Northwestern",
+      "role": "Multimodal intelligence \u00b7 Northwestern",
       "connection": "An invited keynote at the grounded VLM workshop links multimodal reasoning with reliable physical-world evidence.",
       "eventIds": [
         "n26-vlm-li"
@@ -1218,7 +1226,7 @@
     },
     {
       "name": "Jie Tan",
-      "role": "Embodied learning · Google DeepMind",
+      "role": "Embodied learning \u00b7 Google DeepMind",
       "connection": "An organizer-listed fireside chat connects vision-language grounding with learning and acting in the physical world.",
       "eventIds": [
         "n26-vlm-tan"
@@ -1227,7 +1235,7 @@
     },
     {
       "name": "Gerard Pons-Moll",
-      "role": "3D vision · University of Tübingen",
+      "role": "3D vision \u00b7 University of T\u00fcbingen",
       "connection": "Listed as an invited speaker in World Models in Physical AI. The agenda has not assigned an individual talk time.",
       "eventIds": [
         "n26-137511"
@@ -1236,7 +1244,7 @@
     },
     {
       "name": "Jan Eric Lenssen",
-      "role": "Visual representations · Saarland / MPI-INF",
+      "role": "Visual representations \u00b7 Saarland / MPI-INF",
       "connection": "Listed as an invited speaker at the physical-AI world-model workshop; particularly relevant to structured video and geometric representations.",
       "eventIds": [
         "n26-137511"
@@ -1245,7 +1253,7 @@
     },
     {
       "name": "Danijar Hafner",
-      "role": "World models · Google DeepMind",
+      "role": "World models \u00b7 Google DeepMind",
       "connection": "An invited speaker in the physical-AI workshop, relevant to learning and planning with predictive latent models. Individual time is unassigned.",
       "eventIds": [
         "n26-137511"
@@ -1254,7 +1262,7 @@
     },
     {
       "name": "Been Kim",
-      "role": "Interpretability · Google DeepMind",
+      "role": "Interpretability \u00b7 Google DeepMind",
       "connection": "Listed as an invited speaker at Interpretability as a Science, a methods-focused complement to vision and multimodal interpretation.",
       "eventIds": [
         "n26-137527"
@@ -1298,7 +1306,7 @@
       "sourceUrl": "https://neurips.cc/virtual/2026/invited-talk/178416"
     },
     {
-      "name": "José Hernández-Orallo",
+      "name": "Jos\u00e9 Hern\u00e1ndez-Orallo",
       "role": "Main-conference invited speaker",
       "connection": "Capability profiles and task demands offer a framework for more informative model evaluation.",
       "eventIds": [
@@ -1328,7 +1336,7 @@
   "briefings": {
     "2026-12-06": {
       "title": "Start with geometry. Stay for generation.",
-      "text": "Use expo day to connect 3D reasoning, visual language and creative AI. Sony’s afternoon workshop and the evening robotics talk are the anchors.",
+      "text": "Use expo day to connect 3D reasoning, visual language and creative AI. Sony\u2019s afternoon workshop and the evening robotics talk are the anchors.",
       "note": "Several expo sessions run in parallel. Save your preferred route and keep an alternative."
     },
     "2026-12-07": {
@@ -1400,6 +1408,7 @@
       "n26-180654"
     ],
     "2026-12-08": [
+      "n26-148536",
       "n26-150907",
       "n26-176397",
       "n26-176396"

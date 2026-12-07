@@ -21,7 +21,7 @@ The application uses React, TypeScript, and Vite with npm and a lockfile. It bui
 | `scripts/` | Reproducible collection, normalization, deduplication, and validation |
 | `.github/workflows/` | Production build and GitHub Pages deployment |
 
-Daily-guide text search must search the full Sydney program across all conference days, including uncurated papers. Show date-grouped results and make active filters clear; clearing the query must restore the selected day and section. My Schedule searches saved events. Preserve these distinctions in regression tests.
+Daily-guide text search must search the full Sydney program across all conference days, including uncurated papers. Show date-grouped results and make active filters clear; clearing the query must restore the selected day and section. My Schedule searches saved events. Daily Itinerary merges curated recommendations and bookmarked events for the selected day; Overview must retain saved posters/orals and saved entries beyond its suggestion cap. Saving does not assign an editorial priority. Preserve these distinctions in regression tests.
 
 Keep collected facts separate from editorial recommendations and rendered components. Use structured JSON data imported at build time or loaded as static assets. Refresh data through scripts without changing application source; publish refreshed static assets through the deployment pipeline as needed.
 

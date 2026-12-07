@@ -1,6 +1,6 @@
 # NeurIPS 2026 Sydney conference companion
 
-Last updated: December 5, 2026 (Toronto; December 6 in Sydney).
+Last updated: December 7, 2026 (Toronto; December 8 in Sydney).
 
 ## Purpose and attendee
 
@@ -17,6 +17,7 @@ The user has broad interests in computer vision and deep learning, with particul
 - Mechanistic interpretability, especially vision and multimodal models.
 - 3D and 4D modeling, reconstruction, and generation.
 - World models.
+- Generative modeling, including diffusion, flow-based and autoregressive methods and visual/3D/video generation.
 - Video understanding, representation learning, and generation.
 - Vision-language and multimodal models.
 
@@ -171,3 +172,13 @@ Local verification passed 20 domain/source tests, validation of 6,530 Sydney rec
 Origin is https://github.com/CSProfKGD/neurips2026-sydney.git . GitHub Pages uses the Actions workflow with the actual repository subpath. Bookmark storage remains per browser and origin; localhost selections do not transfer automatically to the HTTPS site or another device. No account synchronization or offline support is claimed.
 
 Publication completed successfully through Actions run https://github.com/CSProfKGD/neurips2026-sydney/actions/runs/47557812193 (app commit5a93d36). CI passed all20 domain/source tests and all36 browser tests, then production build and Pages deployment. The independent reviewer verified the actual HTTPS site in isolated WebKit portrait and landscape: saving an uncurated paper, My Schedule, reload, new-tab direct schedule link, removal and removal persistence all passed. Logo, JSON data, JS and CSS returned200 under the real repository subpath, with no page errors or horizontal overflow. Final app link: https://csprofkgd.github.io/neurips2026-sydney/ . The Expo-day entry link is https://csprofkgd.github.io/neurips2026-sydney/#/day/2026-12-06 . No physical iPhone hardware test is claimed. Documentation-only follow-up commits do not change deployed application assets.
+
+## Saved search events and curation correction
+
+The user reported that an uncurated paper bookmarked from search did not appear in the daily itinerary. It was stored correctly in My Schedule; daily views incorrectly restricted their source to editorial recommendations. Daily Itinerary now merges curated events with saved events for that day, respecting active filters. Overview includes all saved types, including posters/orals and saved events beyond its seven-suggestion preview. Removing an uncurated bookmark removes it from the daily itinerary; curated suggestions remain. Conflict and incomplete-time checks use the merged itinerary. Storage keys and IDs are unchanged.
+
+Cross-Model Circuit Discovery (n26-148536) is now a Must see Interpretability recommendation and a Tuesday top pick. The reviewed official paper-index abstract describes sparse shared cross-layer circuits between vision models and class transfer without gradient updates, directly supporting the mechanistic interpretability rationale. Existing Sydney calendar eligibility/time/room/poster facts are retained; this is an editorial correction, not a fresh calendar verification. Recommendation count is now82. Tests cover both this curated paper and a distinct uncurated saved paper.
+
+The user also requested itinerary-first layout and Generative modeling as a new interest. Overview now presents its chronological itinerary before Worth making time for. Generative modeling is available in the topic controls and research lens; inference for searchable records supports discovery, not editorial priority. A broader Sydney paper/abstract review is in progress and must report actual review coverage rather than claim an exhaustive personal relevance assessment.
+
+Local revision verification: 23 domain/source tests, strict TypeScript, production subpath build and ten targeted mobile Safari portrait/landscape checks passed. Independent rendered review confirmed saved uncurated paper persistence/removal in both daily itinerary views, chronological order and Cross-Model as a Must see interpretability recommendation. The broader source/abstract audit remains in progress.

@@ -1,4 +1,4 @@
-export const TOPICS = ['Interpretability', '3D & 4D', 'World models', 'Video', 'Multimodal', 'Beyond your lens'] as const;
+export const TOPICS = ['Interpretability', '3D & 4D', 'World models', 'Video', 'Multimodal', 'Generative modeling', 'Beyond your lens'] as const;
 export type Topic = typeof TOPICS[number];
 export type Priority = 'Must see' | 'Highly recommended' | 'Worth exploring';
 export interface Source { url:string; retrievedAt:string; sydneyEvidence?:string }
